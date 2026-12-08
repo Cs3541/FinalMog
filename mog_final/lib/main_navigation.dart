@@ -40,7 +40,7 @@ class _MainNavigationState extends State<MainNavigation> {
                 borderRadius: BorderRadius.circular(11),
               ),
               child: const Icon(
-                Icons.auto_awesome,
+                Icons.work_rounded,
                 color: Colors.white,
                 size: 20,
               ),
@@ -55,23 +55,6 @@ class _MainNavigationState extends State<MainNavigation> {
               ),
             ),
           ],
-        ),
-      ),
-      body: Center(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 24),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 480),
-            child: SearchBar(
-              hintText: 'Search',
-              leading: const Icon(Icons.search_rounded, color: _blue),
-              backgroundColor: const WidgetStatePropertyAll(Colors.white),
-              elevation: const WidgetStatePropertyAll(0),
-              side: const WidgetStatePropertyAll(
-                BorderSide(color: Color(0xFFDCE5F5)),
-              ),
-            ),
-          ),
         ),
       ),
       bottomNavigationBar: NavigationBar(
