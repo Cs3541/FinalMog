@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'views/job_search_screen.dart';
 
 const _blue = Color(0xFF246BFD);
 const _navy = Color(0xFF142447);
@@ -14,12 +15,13 @@ class MainNavigation extends StatefulWidget {
 class _MainNavigationState extends State<MainNavigation> {
   int _selectedIndex = 0;
 
-  static const _titles = [
-    'Home',
-    'Calendar',
-    'Career goals',
-    'Videos',
-    'Settings',
+  final List<Widget> _titles = [
+    const Text('Home'),
+    JobSearchScreen(),
+    const Text('Calendar'),
+    const Text('Career goals'),
+    const Text('Videos'),
+    const Text('Settings'),
   ];
 
   @override
@@ -30,33 +32,8 @@ class _MainNavigationState extends State<MainNavigation> {
         backgroundColor: Colors.white,
         surfaceTintColor: Colors.white,
         titleSpacing: 20,
-        title: Row(
-          children: [
-            Container(
-              width: 34,
-              height: 34,
-              decoration: BoxDecoration(
-                color: _blue,
-                borderRadius: BorderRadius.circular(11),
-              ),
-              child: const Icon(
-                Icons.work_rounded,
-                color: Colors.white,
-                size: 20,
-              ),
-            ),
-            const SizedBox(width: 10),
-            Text(
-              _titles[_selectedIndex],
-              style: const TextStyle(
-                color: _navy,
-                fontSize: 19,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ],
-        ),
       ),
+      body: IndexedStack(index: _selectedIndex, children: _titles),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _selectedIndex,
         onDestinationSelected: (index) {
@@ -69,6 +46,11 @@ class _MainNavigationState extends State<MainNavigation> {
             icon: Icon(Icons.home_outlined),
             selectedIcon: Icon(Icons.home_rounded),
             label: 'Home',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.search_outlined),
+            selectedIcon: Icon(Icons.search_rounded),
+            label: 'Job Search',
           ),
           NavigationDestination(
             icon: Icon(Icons.calendar_month_outlined),

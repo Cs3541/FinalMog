@@ -14,9 +14,6 @@ class JobSearchPresenter {
   // Method to get company
   String? get company => _jobSearchModel.company;
 
-  // Method to get job type
-  String? get jobType => _jobSearchModel.jobType;
-
   // Method to get salary range
   String? get salaryRange => _jobSearchModel.salaryRange;
 

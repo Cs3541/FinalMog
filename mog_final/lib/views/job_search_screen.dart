@@ -2,12 +2,12 @@ import 'package:flutter/material.dart';
 import '../models/job_search_model.dart';
 import '../presenters/job_search_presenter.dart';
 
-class jobSearchScreen extends StatefulWidget {
+class JobSearchScreen extends StatefulWidget {
   @override
-  _jobSearchScreenState createState() => _jobSearchScreenState();
+  _JobSearchScreenState createState() => _JobSearchScreenState();
 }
 
-class _jobSearchScreenState extends State<jobSearchScreen> {
+class _JobSearchScreenState extends State<JobSearchScreen> {
   final JobSearchModel _jobSearchModel = JobSearchModel();
   late JobSearchPresenter _jobSearchPresenter;
 
@@ -48,14 +48,6 @@ class _jobSearchScreenState extends State<jobSearchScreen> {
               onChanged: (value) {
                 setState(() {
                   _jobSearchModel.company = value;
-                });
-              },
-            ),
-            TextField(
-              decoration: InputDecoration(labelText: 'Job Type'),
-              onChanged: (value) {
-                setState(() {
-                  _jobSearchModel.jobType = value;
                 });
               },
             ),
