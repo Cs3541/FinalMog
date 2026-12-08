@@ -1,0 +1,731 @@
+Company,Job Title,Location,Salary
+Lawrence Berkeley National Laboratory,2024 Associate Software Engineer - Linthicum MD,"Linthicum, MD",$92K - $116K 
+Grand Canyon Education,2025 BNY Summer Internship Program - Engineering (Developer),"Pittsburgh, PA",$185K - $206K 
+Optum,2025 Early Career Program: Software Engineering,"Charlotte, NC",$124K - $211K 
+OpenAI,2128 Software Engineer 1 (Java Focused),"Annapolis Junction, MD",$135K - $155K 
+Adobe,2251 Java & NiFi Software Engineer,"Annapolis Junction, MD",$86K - $111K 
+INTEL,AI Research Engineer,Arizona,$107K - $150K 
+Standard Bots,AI SaaS Engineer,"San Francisco, CA",$62K - $102K 
+Neurable,"AI Software Engineer, Campus, United States - BCG X","Los Angeles, CA",$130K - $210K 
+Pressco Technology,"API Services - Senior Software Engineer - Java, Spring Boot","Buffalo, NY",$79K - $159K 
+Bayer,Application Programmer Analyst/Developer I,"Fort Collins, CO",$97K - $129K 
+OpenAI,Apprentice ETL Software Engineer,"Elkridge, MD",$160K - $385K 
+Consumers Energy,Assoc Software Engineer,"Jackson, MI",$90K - $124K 
+"Delta Defense, LLC","Associate Engineer, Analytics","West Bend, WI",$82K - $115K 
+Mill-Max,Associate Software Developer,"Aiken, SC",$80K - $100K 
+CVS Health,Associate Software Development Engineer - Colleague Experience,"Woonsocket, RI",$104K - $136K 
+ACI Worldwide,Associate Software Engineer,"Lenexa, KS",$240K 
+General Assembly,Associate Software Engineer,"Austin, TX",$87K - $171K 
+Infor,Associate Software Engineer,"Alpharetta, GA",$77K - $94K 
+Relias,Associate Software Engineer,"Morrisville, NC",$107K - $144K 
+The MITRE Corporation,Associate Software Engineer,"Bedford, MA",$108K - $199K 
+University of Dayton,Associate Software Engineer,"Dayton, OH",$75K - $103K 
+World Vision USA,Associate Software Engineer - C# Emphasis,"Pullman, WA",$140K - $180K 
+"Universal Health Services, Inc. - Corporate Office",Associate Software Engineer - Data Analytics,"King of Prussia, PA",$96K - $146K 
+GLOBALFOUNDRIES,"Associate Software Engineer - Technology Development Program, Summer 2025 - Atlanta, GA","Atlanta, GA",$140K - $175K 
+Ansira,Associate Software Engineer (on-site),"Portsmouth, NH",$130K - $150K 
+"Garmin International, Inc.","Associate Software Engineer, Edwards Air Force Base","Edwards AFB, CA",$85K - $130K 
+Multi State Lottery Association,"Associate, Python / Perl Dev","Alpharetta, GA",$83K - $110K 
+"BillGO, Inc.",ATM Software Engineer (Level III),"Frisco, TX",$69K - $107K 
+Salesforce,Automotive Software Engineer,"Sterling Heights, MI",$129K - $224K 
+Red Ventures,Autonomy Software Engineer,"Ann Arbor, MI",$108K - $151K 
+"Benistar Administrative Services, Inc.",AWS Cloud Engineer,"Avon, CT",$86K - $131K 
+"Stefanini, Inc",AWS Cloud Engineer,"Richmond, VA",$96K - $117K 
+CoinFlip,AWS DevOps Engineer,"Chicago, IL",$65K - $95K 
+JBT Corporation,Back End Software Engineer,"Houston, TX",$55K - $90K 
+Spotify,Backend Engineer II,"New York, NY",$123K - $175K 
+VETERANS ENGINEERING INCORPORATED,Backend Python Software Engineer,"Annapolis Junction, MD",$88K - $117K 
+"AB2 Consulting, Inc.",Backend Software Engineer,"Fort George G Meade, MD",$168K - $253K 
+Koalafi,Backend Software Engineer,"Richmond, VA",$161K - $239K 
+LEGO,Backend Software Engineer,"Irvine, CA",$100K - $200K 
+Pegasystems,"Backend Software Engineer, Deliverability","San Francisco, CA",$165K - $211K 
+EOG Resources,"Backend Software Engineer, Digital Banking-Payments","Phoenix, AZ",$99K 
+BNY Mellon,Build Engineer,California,$85K - $115K 
+Innovative Systems,C Software Engineer,"Pittsburgh, PA",$84K - $140K 
+TigerGraph,C# Software Developer,United States,$187K - $197K 
+"Garmin International, Inc.",C# Software Engineer,"Cary, NC",$95K - $118K 
+Intone Networks,C# Software Engineer,Pennsylvania,$87K - $124K 
+SoFi,CAD Software Engineer (Cabinets),"Hillsboro, TX",$161K - $253K 
+Ops Tech Alliance,Cleared Junior Software Engineer,"Annapolis Junction, MD",$90K - $126K 
+Bank of America,Cleared Software Engineer,"Denver, CO",$129K - $224K 
+"Rochester Software Associates, Inc.",Clojure Software Engineer,"Agoura Hills, CA",$66K - $94K 
+Colorado State University,Cloud Engineer,"Westlake, TX",$120K - $140K 
+Focus Technology Solutions Inc,Cloud Engineer,"Boston, MA",$150K - $225K 
+"IRALOGIX,Inc",Cloud Engineer,United States,$111K - $153K 
+RVO Health,Cloud Engineer,"Chicago, IL",$91K - $119K 
+Sirius XM,Cloud Engineer,Remote,$105K - $125K 
+State of Colorado Job Opportunities,Cloud Engineer (Remote from anywhere in Colorado),Colorado,$92K - $133K 
+SpecialT Tech,Cloud Engineer Manager,Remote,$76K - $108K 
+Noblis,Cloud Software Development Engineer,"Fort Collins, CO",$86K - $129K 
+Synergy ECP,Cloud Software Engineer,"Fairfax, VA",$79K - $159K 
+Artera Technologies,Cloud Software Engineers,United States,$147K - $189K 
+Zoox,Co-Op: Software (Spring 2025),"Shippensburg, PA",$83K - $136K 
+"Twitch Interactive, Inc.","Computer Science, Software Engineers, Programmers","Jacksonville, FL",$103K - $149K 
+Decision Six,Contract Software Engineer,"Los Angeles, CA",$62K - $102K 
+Warner Bros. Discovery,Custom Software Engineer,"Pompano Beach, FL",$103K - $147K 
+"Bio-Rad Laboratories, Inc.",Data Center Services - Software Engineer,"Plano, TX",$86K - $116K 
+Zenith Services,Data Engineer / Software Engineer,"Chantilly, VA",$108K - $156K 
+Florida State College at Jacksonville,Deployment Engineer (Hybrid),"Newark, NJ",$69K - $91K 
+Schneider Electric,"Design Enablement Engineer, Software Engineering AI/Machine Learning (2024 New College Graduate)","Malta, NY",$61K - $95K 
+Astrion,DevOps Engineer,"Oklahoma City, OK",$117K - $306K 
+CliftonLarsonAllen,DevOps Engineer,"Minneapolis, MN",$94K - $156K 
+"CPS Solutions, LLC",DevOps Engineer,United States,$82K - $106K 
+Excelacom,DevOps Engineer,"Denver, CO",$78K - $129K 
+Innovative Defense Technologies (IDT),DevOps Engineer,"Chalfont, PA",$96K - $128K 
+Prevail,DevOps Engineer,Remote,$100K - $140K 
+Teamups,DevOps Engineer,"Newtown Square, PA",$200K - $370K 
+WALGREENS,DevOps Engineer,"Deerfield, IL",$87K - $119K 
+USN Technical Associates,DevSecOps Software Engineer,"Fall River, MA",$113K - $161K 
+Delta Dental Ins.,DO178C Software Engineer,"Everett, WA",$93K - $147K 
+Microsoft,DSP Software Engineer,"Framingham, MA",$80K - $111K 
+Zoox,Eaton Development Program: Engineering Technology - Software,"Peachtree City, GA",$72K - $127K 
+Radiance Technologies,Ecosystems Software Engineer,United States,$100K - $115K 
+Blockit Now Inc,Elixir Software Engineer,"McKinney, TX",$175K - $250K 
+Wipro,Embedded C / Linux Software Engineer - Marine,"Olathe, KS",$110K - $150K 
+Blue Origin,Embedded Flight Software Engineer – New Glenn,"Seattle, WA",$189K - $284K 
+Honeywell,Embedded Software Engineer,"Salem, OR",$88K - $140K 
+Fabletics,Engineer,"Phoenix, AZ",$64K - $101K 
+Amex,Engineer - React/JavaScript,"Sunrise, FL",$124K - $142K 
+Thompson Gray Inc.,Engineer (Software),Redstone Arsenal,$72K - $159K 
+Accrete.AI,Engineer I-Software,"San Jose, CA",$55K - $186K 
+JPMorgan Chase & Co,Engineer IV Software,"Jacksonville, FL",$100K - $153K 
+GE HEALTHCARE,"Engineer, Junior Software","Lexington Park, MD",$90K - $130K 
+Wisenbaker Builder Services,"Engineering Software Administrator (e-Builder, Primavera P6)","Laurel, MD",$70K - $115K 
+Kasasa,Entry Level Developer,"Melbourne, FL",$102K - $204K 
+Alphataraxia,Entry Level Software Engineer,"Annapolis Junction, MD",$90K - $103K 
+SOFT LABS NA,Entry Level to Senior Level Software Developers,"Northborough, MA",$85K - $127K 
+The Bank of New York Mellon Corporation,Entry Level to Senior Level Software Developers,"Germantown, MD",$170K - $200K 
+Federal Reserve Bank of Boston,Experienced Front-End Engineer,"Fort Collins, CO",$81K - $109K 
+Principal Financial Group,Experienced Software Engineer,"Des Moines, IA",$51K - $78K 
+"Garmin International, Inc.",Experienced Software Engineer - Scaled Access,"New York, NY",$70K - $96K 
+"JRC Integrated Systems, LLC",Experienced: Core Infrastructure Software Engineer,Remote,$126K - $237K 
+Microchip Technology,Expert Software Engineer,"Oakland, CA",$140K 
+UiPath,Expert Software Engineer,"Alpharetta, GA",$50K - $60K 
+Prophet Software,Field Software Support Engineer,"Hillsboro, OR",$89K - $129K 
+Artint Knowledge Tech,Firmware (Linux) Dev I,Remote,$100K - $128K 
+Umbra,Firmware Engineer,"Cheshire, CT",$109K - $209K 
+"Akina, Inc.",Founding Software Engineer,"San Francisco, CA",$92K - $156K 
+Schneider Electric,Freelance Web Developer,"Colony, AL",$130K - $300K 
+Millennium Management,Front End Engineer,United States,$78K - $126K 
+Ford Motor Company,"Front End Engineer, Sponsored Brands - Fixed","New York, NY",$92K - $133K 
+Macy’s,Front End/UI Mid-Level Software Engineer,"Annapolis Junction, MD",$102K - $132K 
+QinetiQ US,Front-End Developer,"Burr Ridge, IL",$160K - $385K 
+Costco Wholesale,Front-End Engineer - Content Platform,"Boulder, CO",$91K - $134K 
+"Crunchyroll, LLC",Frontend Software Engineer,"Mount Laurel, NJ",$54K - $98K 
+CVS Health,"Frontend Software Engineer Graduate, TikTok Infrastructure - 2025 Start (BS/MS)","San Jose, CA",$69K - $120K 
+Favorited,Full Stack Engineer,"Santa Monica, CA",$150K - $250K 
+M&T Bank,Full Stack Engineer,"Raleigh, NC",$143K - $256K 
+PMall,Full Stack Engineer,"Washington, DC",$96K - $118K 
+Infosys,"Full Stack Engineer, Leverage Engineering","San Francisco, CA",$130K - $165K 
+PAC GROUP LLC,Full Stack Java Software Engineer (hybrid),"Annapolis Junction, MD",$59K - $88K 
+The Aerospace Corporation,Full Stack Software Developer,"Duluth, GA",$94K - $160K 
+3 Reasons Consulting,Full Stack Software Engineer,Washington State,$100K - $158K 
+"iconectiv, LLC.",Full Stack Software Engineer,"Mountain View, CA",$120K - $140K 
+"T-Mobile USA, Inc.",Full Stack Software Engineer & API Developer,"Canoga Park, CA",$157K - $207K 
+University of Washington,Full Stack Software Engineer Level 1,"Arlington, VA",$109K - $145K 
+Cash App,Full-Stack Software Developer,"Hartford, CT",$89K - $128K 
+Apriva,Full-Stack Software Engineer – Digital Money and Payments Research & Development,"Boston, MA",$154K - $279K 
+Honeywell,Full-Stack Software Engineer – LMTS / PMTS,"San Francisco, CA",$104K - $348K 
+Arrowstreet Capital,Fullstack Software Engineer,"Boston, MA",$129K - $228K 
+Walter P Moore,Go Lang/Platform Engineer,"Jersey City, NJ",$175K - $265K 
+Autodesk,"Golang Software Engineer (VISTA BIGHITTER), BS+7, Telework","Annapolis Junction, MD",$87K - $125K 
+IMC Financial Markets,Graduate Software Engineer,"Chicago, IL",$70K - $90K 
+Oracle,Ground Software Engineer,Virginia,$84K - $106K 
+PQSecure Technologies,Hardware/Software Engineer,"Boca Raton, FL",$88K - $119K 
+Datadog,"IMC - Software Engineer, application via RippleMatch","Chicago, IL",$150K - $240K 
+Q9Software,IoT Engineer,"Milwaukee, WI",$80K - $110K 
+bellelynn,IT Software Engineer,"Boise, ID",$77K - $104K 
+Slate Magazine,IT Software Engineer- NBS,"Lincoln, NE",$104K - $163K 
+Amex,Java Engineer,"Plantation, FL",$100K - $125K 
+Staffed4U,Java Software Engineer,"Annapolis Junction, MD",$94K - $153K 
+"Garmin International, Inc.",Jr Cloud Engineer,"Phoenix, AZ",$70K - $90K 
+Likewize,Jr DevOps Engineer,"Dallas, TX",$61K - $104K 
+GoTab Inc,Jr. Deployment Engineer,"Arlington, VA",$113K - $139K 
+DocuSign,Jr. Developer,"Phoenix, AZ",$90K - $127K 
+Power3 Solutions and Partnering Companies,Jr. Java Software Engineer (SWE1) (PP) 228,"Annapolis Junction, MD",$102K - $143K 
+DaqScribe Solutions,Jr. Software Engineer,United States,$73K - $109K 
+Fanatics Inc.,JR. SOFTWARE ENGINEER,"Columbia, MD",$185K - $200K 
+Rippling,Jr. Software Engineer - Hybrid/Remote,Remote,$69K - $98K 
+Valkyrie Enterprises,Junior Computer/Software Engineer (Job ID: 3433),"Huntsville, AL",$138K - $178K 
+Tesla,Junior Java Software Engineer,"Fort Meade, MD",$234K - $284K 
+QED Systems LLC,Junior Python Developer,"Charlotte, NC",$98K - $209K 
+Rekuten Global,Junior Ruby on Rails Engineer,Remote,$115K - $155K 
+CPS Insurance Services,Junior Software Developer,"Phoenix, AZ",$192K - $245K 
+Microsoft,Junior Software Developer (Java & Azure Cloud),"Woonsocket, RI",$93K - $129K 
+Snapchat,Junior Software Engineer,"Annapolis Junction, MD",$102K - $174K 
+"Sonalysts, Inc.",Junior Software Engineer,"Waterford, CT",$75K - $115K 
+Synergy ECP,Junior Software Engineer,"Fort Meade, MD",$73K - $117K 
+"Visionist, Inc.",Junior Software Engineer,"Fort Meade, MD",$101K - $160K 
+ELEVI Associates,Junior Software Engineer - Panama Shift!,"Annapolis Junction, MD",$60K - $80K 
+BOEING,Junior Software Engineer (SWE1) (QC) TTO16-022,"Annapolis Junction, MD",$112K - $154K 
+ISPA Technology,Junior Software Systems Engineer,"Washington, DC",$120K - $150K 
+Matthews International Corporation,Lead Front-End Software Engineer,"Austin, TX",$74K - $100K 
+DraftKings,Lead Software Engineer - Supply Chain,"Johns Creek, GA",$187K - $280K 
+Early Warning Services,Machine Learning Engineer (Early Career),"New York, NY",$88K - $120K 
+Rocket Software,Machine Learning Software Engineer,Massachusetts,$138K - $294K 
+Beshenich Muir & Associates Llc,Magento Developer,Remote,$91K - $152K 
+Gradient,Mid Level Software Engineer,"Hanover, MD",$94K - $118K 
+ISPA Technology,Mid to Senior Level Software Engineer,"San Diego, CA",$123K - $198K 
+COMSOL Inc.,Mid-Level Software Engineer,"Huntsville, AL",$116K - $174K 
+Soar Technology,Mid-Level Software Engineer – HYBRID!,"Quantico, VA",$60K - $112K 
+Scentsy Inc,Mid-Level Software Systems Engineer,United States,$101K - $187K 
+Honeycomb.io,Midlevel Site Reliability Engineer,United States,$141K - $179K 
+NetApp,ML Software Engineer,Remote,$105K - $152K 
+Salesforce,MTS Software Engineer,"San Francisco, CA",$90K - $113K 
+Morgan Stanley,NERA Associate Software Engineer,"White Plains, NY",$155K - $221K 
+Grote Industries,Networks - Embedded Software Engineer,"Madison, IN",$160K - $180K 
+Schlumberger,New Engineer-in-Training (NET) Rotational Program,"Houston, TX",$120K - $250K 
+The Wolf Works LLC,Node JS,"Austin, TX",$86K - $105K 
+Ford Motor Company,Node.js/Kotlin Software Engineer IV,"Jacksonville, FL",$61K - $89K 
+"IntelliGenesis, LLC",OneStream Software Systems Engineer,United States,$111K - $184K 
+Zoox,Optimization Software Engineer,"San Francisco, CA",$66K - $132K 
+ByteDance,Perception Software Engineer - ML Ops,Remote,$100K - $155K 
+"VIZIO, Inc.",PHP Engineer,"Tampa, FL",$74K - $92K 
+New River Systems Corporation,Physics/Math Graduate - Entry Level Software Developer,"Vienna, VA",$110K - $145K 
+NBCUniversal,Post Software Engineer,"Englewood Cliffs, NJ",$145K - $162K 
+CDK Global,Principal Software Engineer,"Seattle, WA",$78K - $102K 
+f5,Principal Software Engineer,"Seattle, WA",$82K - $102K 
+WALGREENS,Principal Software Engineer,"Bellevue, WA",$90K - $125K 
+Hewlett Packard,Product Engineer I,"Longmont, CO",$97K - $133K 
+Credo,Python Developer,"Fort Meade, MD",$83K - $114K 
+Promega,Python Developer,"Morris Plains, NJ",$67K - $128K 
+PACCAR,Python Engineer,"Annapolis Junction, MD",$160K - $170K 
+Delta Dental Ins.,R&D Software Engineer,"Stennis Space Center, MS",$66K - $68K 
+Lockheed Martin,R&D Software Engineer II,Maryland,$195K - $245K 
+Washington DC government,React Developer,Remote,$96K - $116K 
+Oracle,React Native Engineer,"Bentonville, AR",$73K - $100K 
+Q9Software,React Software Engineer,Colorado,$97K - $155K 
+"Link, LLC",Release Engineer,"Chicago, IL",$86K - $109K 
+"Grammarly, Inc.",Research Software Engineer,"Burlington, VT",$98K - $209K 
+Intuitive Machines LLC,Research Software Engineer,"Houston, TX",$295K - $440K 
+University of Oregon,Research Software Engineer,"Eugene, OR",$155K - $180K 
+INTEL,Security Software Engineer,"Phoenix, AZ",$71K - $237K 
+Zoox,Security Software Engineer I,"Palo Alto, CA",$80K - $108K 
+Wellington Management,Senior .NET Software Engineer,"Cary, NC",$79K - $124K 
+Fanatics Inc.,"Senior AI/ML Software Engineer, Java - Remote","Eden Prairie, MN",$90K - $140K 
+U.S. Bank National Association,Senior Backend Software Engineer (Hybrid),"Bellevue, WA",$93K - $132K 
+Ateliere Creative Technologies,Senior DevOps Engineer - Los Angeles,"Los Angeles, CA",$98K - $209K 
+DKW Communications,Senior Engineer - Java - GO2 Unify,"Sunrise, FL",$125K - $150K 
+Logistics Management Institute,Senior Front End Software Engineer,"Chicago, IL",$94K - $122K 
+Experian,Senior Frontend Software Engineer - Customer Service Plateform - Seattle,"Seattle, WA",$85K - $150K 
+Versaterm,Senior Full-Stack Web Applications Software Engineer,"Santa Clara, CA",$80K - $94K 
+Boston Consulting Group,Senior Fullstack Software Engineer - Perception Metrics Platform,"San Francisco, CA",$100K - $160K 
+CVS Health,"Senior FullStack Software Engineer (hybrid - Andover, MA)","Andover, MA",$108K - $116K 
+Accenture Federal Services,Senior React/Javascript Software Engineer,"San Antonio, TX",$74K - $122K 
+Clearwater Analytics,Senior Software Development Engineer,"Seattle, WA",$120K - $140K 
+Tesla,Senior Software Development Engineer,"San Jose, CA",$74K - $109K 
+Michelin,Senior Software Development Engineer - Data Engineering Team,"Seattle, WA",$76K - $107K 
+Amazon.com Services LLC,Senior Software Engineer,"Boulder, CO",$94K - $136K 
+ANB Sourcing LLC,Senior Software Engineer,"Bellevue, WA",$102K - $134K 
+BAXTER,Senior Software Engineer,"Johnston, IA",$129K - $207K 
+BOEING,Senior Software Engineer,"Washington, DC",$343K - $637K 
+BOEING,Senior Software Engineer,"Alpharetta, GA",$74K - $98K 
+Cityblock Health,Senior Software Engineer,New York State,$82K - $118K 
+Costco Wholesale,Senior Software Engineer,"Boston, MA",$110K - $154K 
+Delta Dental Ins.,Senior Software Engineer,Whitehall Township,$125K - $160K 
+ElectronX,Senior Software Engineer,"Dallas, TX",$90K - $131K 
+Enersys,SENIOR SOFTWARE ENGINEER,"Carrollton, TX",$138K - $297K 
+ENVISN INCORPORATED,Senior Software Engineer,"Burlingame, CA",$126K - $265K 
+f5,Senior Software Engineer,"Pittsburgh, PA",$125K - $140K 
+Galvion,Senior Software Engineer,"Boston, MA",$138K - $192K 
+Gelber Group,Senior Software Engineer,"Los Altos, CA",$110K - $143K 
+Honda Research Institute USA,Senior Software Engineer,"Boston, MA",$86K - $145K 
+"IPSecure, Inc.",Senior Software Engineer,"Patrick AFB, FL",$52K - $200K 
+Leidos,Senior Software Engineer,"Denver, CO",$88K 
+LinQuest Corporation,Senior Software Engineer,Massachusetts,$53K - $107K 
+Mastercard,Senior Software Engineer,"Auburn Hills, MI",$94K - $137K 
+NMG Technology Services,Senior Software Engineer,Oregon,$37K - $82K 
+Noblis,Senior Software Engineer,"Irving, TX",$85K - $131K 
+Prove,Senior Software Engineer,"Chicago, IL",$129K - $224K 
+Ryzlink DBA Chuwa America,Senior Software Engineer,"Arlington, VA",$75K 
+"SICK, Inc.",Senior Software Engineer,"Point Mugu NAWC, CA",$77K - $102K 
+T.M. Bier & Associates,Senior Software Engineer,"Oklahoma City, OK",$108K - $216K 
+Tencent,Senior Software Engineer,"Vienna, VA",$84K - $132K 
+thatgamecompany,Senior Software Engineer,"Santa Monica, CA",$116K - $150K 
+U.S. Bank National Association,Senior Software Engineer,"Hopkins, MN",$88K - $128K 
+Uber,Senior Software Engineer,"Santa Barbara, CA",$97K - $197K 
+Valkyrie Enterprises,Senior Software Engineer,"Seattle, WA",$69K - $107K 
+"Vivint, Inc.",Senior Software Engineer,"Deerfield, IL",$95K - $130K 
+Workiva,Senior Software Engineer,Remote,$87K - $135K 
+"HireIO, Inc.",Senior Software Engineer - Aviation Databases,"Olathe, KS",$73K - $88K 
+"Chick-fil-A, Inc.",Senior Software Engineer - Backend Development,"Atlanta, GA",$70K - $103K 
+Eaton,Senior Software Engineer - C# & Rust,New Jersey,$72K - $108K 
+"Garmin International, Inc.",Senior Software Engineer - Courier Pricing,"New York, NY",$83K - $110K 
+Camelot Integrated Solutions Inc.,Senior Software Engineer - Delivery Tech,"Miami, FL",$91K - $137K 
+Edward Rose & Sons,Senior Software Engineer - Digital Pathology,"Santa Clara, CA",$161K - $243K 
+Intellisource Colorado LLC,Senior Software Engineer - Enterprise People Technology,"Bentonville, AR",$112K - $165K 
+Front,Senior Software Engineer - Frontend - Sheets,United States,$144K - $200K 
+Topaz Labs,Senior Software Engineer - Photo AI,"Dallas, TX",$68K - $106K 
+"GAP Solutions, Inc.",Senior Software Engineer - Platform,Remote,$130K - $140K 
+Peloton,"Senior Software Engineer - Python, Celery, Redis","Oakland, CA",$81K - $118K 
+Perforce Software,Senior Software Engineer - US,Remote,$115K - $150K 
+CVS Health,Senior Software Engineer - Warehouse,"Miami, FL",$160K - $175K 
+GE HEALTHCARE,Senior Software Engineer – Emulation,"Andover, MA",$64K - $113K 
+BAE Systems,Senior Software Engineer (CRM),Remote,$84K - $128K 
+WALGREENS,"Senior Software Engineer (Full-Stack, Java, JavaScript)","Bellevue, WA",$89K - $139K 
+"LongPath Technologies, Inc.",Senior Software Engineer (Hybrid Available),"Bolingbrook, IL",$139K - $184K 
+Principal Financial Group,"Senior Software Engineer (Hybrid, Onsite)","Milwaukee, WI",$86K - $119K 
+HAN IT,Senior Software Engineer (Hybrid),"Austin, TX",$108K - $216K 
+Amazon Advertising LLC,Senior Software Engineer (Remote),California,$93K - $128K 
+Vertex Professional Service LLC,Senior Software Engineer (Typescript/Go),"Boston, MA",$130K - $158K 
+Innovative Defense Technologies (IDT),Senior Software Engineer C++,"Chalfont, PA",$105K - $190K 
+BOEING,Senior Software Engineer I,"Houston, TX",$177K - $323K 
+MassMutual Ascend,Senior Software Engineer II,"Cincinnati, OH",$182K - $244K 
+Nyla Technology Solutions,"Senior Software Engineer II, Wise Account","Austin, TX",$86K - $109K 
+Instacart,"Senior Software Engineer, Core Experiences",Remote,$110K - $130K 
+Boeing Intelligence & Analytics,"Senior Software Engineer, Frontend","San Francisco, CA",$94K - $139K 
+YouTube,"Senior Software Engineer, Full Stack, YouTube","New York, NY",$75K - $102K 
+Quantum Systems Inc,"Senior Software Engineer, IOS",Remote,$92K - $120K 
+Rover.com,"Senior Software Engineer, Orders Team","Seattle, WA",$101K - $135K 
+Meta,"Senior Software Engineer, Search Evaluations","San Francisco, CA",$80K - $94K 
+Workday,"Senior Software Engineer, Service Mesh","Boston, MA",$129K - $202K 
+InterImage,"Senior Software Engineer, User Platform (Java)",United States,$129K - $224K 
+Space Coast Intelligent Solutions,ServiceNow Software Engineer,"Washington, DC",$69K - $103K 
+New River Systems Corporation,SharePoint Software Systems Engineer,Remote,$100K - $140K 
+Gopuff,Shopify Webmaster,Remote,$90K - $125K 
+"Aerodyne Industries, LLC",Simulation Software Engineer (ADV00095I),"Kennedy Sp Ct, FL",$72K - $94K 
+Accenture Federal Services,Site Reliability Engineer,United States,$108K - $216K 
+OnMed,Site Reliability Engineer,"Tampa, FL",$158K - $176K 
+Emergent Software,Software and Systems Engineer,"Suffolk, VA",$70K - $125K 
+Candid,Software Certification Engineer 1 - Software Quality,"Salem, OR",$83K - $116K 
+Amazon.com Services LLC,Software Dev Engineer - Computer Science,"Seattle, WA",$112K - $165K 
+Ford Motor Company,"Software Dev Engineer - Machine Learning Apps, Accelerator","Cupertino, CA",$160K - $321K 
+"Audacy, Inc.","Software Dev Engineer, L5 , SFSC Integrations","Seattle, WA",$124K - $234K 
+Akira Technologies Inc.,"Software Dev Engineer, Modeling Software","Boston, MA",$66K - $98K 
+NCR,Software Dev Ops Engineer II,Indiana,$69K - $143K 
+"Advanced Micro Devices, Inc",Software Developer,"Germantown, MD",$87K - $126K 
+Alloy,Software Developer,"Bellevue, WA",$86K - $129K 
+"Amazon Web Services, Inc.",Software Developer,Maryland,$118K - $184K 
+AnaVation,Software Developer,"Quantico, VA",$68K - $136K 
+Collins Aerospace,Software Developer,"Austin, TX",$166K - $228K 
+Elder Research,Software Developer,"Westlake Village, CA",$177K - $251K 
+Fidelity Investments,Software Developer,"Redwood City, CA",$183K - $297K 
+"Grammarly, Inc.",Software Developer,Georgia,$114K - $149K 
+HealthStream,Software Developer,"Nashville, TN",$72K - $118K 
+IdolSoft,SOFTWARE DEVELOPER,"Irving, TX",$104K - $127K 
+MIT,Software Developer,"Cambridge, MA",$155K - $221K 
+Nelnet,Software Developer,"Auburn, IN",$59K - $107K 
+PingWind,Software Developer,United States,$98K - $137K 
+Synergy ECP,Software Developer,"Eglin AFB, FL",$87K - $142K 
+CVS Health,"Software Developer - C#, .NET","Scottsdale, AZ",$108K - $195K 
+Hero Facility Services,Software Developer – Ray Optics,"Burlington, MA",$150K - $185K 
+Sabre Engineering,Software Developer (Job Code 001),"Houston, TX",$50K - $78K 
+Strategic Mission Elements,Software Developer (TypeScript/JavaScript),"Chantilly, VA",$77K - $125K 
+Quantum Systems Inc,"Software Developer Engineer, IT Technical Operations","Honolulu, HI",$135K - $175K 
+CyberKorp,Software Developer in Test,"Hercules, CA",$80K - $119K 
+Apollo Technology Solutions LLC,Software Developer*,"Scott Air Force Base, IL",$89K - $130K 
+Allied Business Consulting,SOFTWARE DEVELOPERS,"Somerset, NJ",$202K - $290K 
+Amerisoft Corporation,Software Developers,"Farmington Hills, MI",$71K - $100K 
+Carrier,Software Developers,"Sherman, TX",$92K - $158K 
+Northwestern Memorial Healthcare,Software Developers,"Chicago, IL",$86K - $120K 
+Boeing Intelligence & Analytics,"Software Developers – Multiple openings – Bloomingdale, IL",United States,$55K 
+BI Labs,SOFTWARE DEVELOPERS (021),"Plainsboro, NJ",$109K - $168K 
+BI Labs,SOFTWARE DEVELOPERS (834),"Plainsboro, NJ",$53K - $96K 
+Adobe,Software Development Engineer,"San Jose, CA",$66K - $97K 
+Brooks Automation,Software Development Engineer,"Fremont, CA",$165K - $190K 
+Clearwater Analytics,Software Development Engineer,"San Jose, CA",$81K - $113K 
+Honeywell,Software Development Engineer,"Lehi, UT",$95K - $136K 
+Innovative Solutions and Support,Software Development Engineer,"Atlanta, GA",$79K - $116K 
+Oncorre,Software Development Engineer,"Seattle, WA",$76K - $116K 
+Radiance Technologies,Software Development Engineer,"Hartford, CT",$158K - $205K 
+York Space Systems,Software Development Engineer,California,$118K - $169K 
+"Flow Systems, Inc",Software Development Engineer - AI/ML,"San Jose, CA",$103K - $141K 
+Intersoft Data Labs,"Software Development Engineer II, Sort Tech","Tempe, AZ",$100K - $135K 
+Hop Labs,Software Development Engineer III,United States,$59K - $86K 
+CARTIKTECH LLC,Software Development Engineer in Test,"Foster City, CA",$67K - $106K 
+CPI Card Group,"Software Development Engineer in Test (SDET) / Okemos, MI (Hybrid)","Okemos, MI",$136K - $200K 
+Snapchat,"Software Development Engineer in Test, Digital Solutions","Bedford, MA",$66K - $90K 
+BorgWarner,"Software Development Engineer, Officer, Onsite","Quincy, MA",$120K - $140K 
+"Messenger, LLC",Software Development ITAM Engineer,"Lansing, MI",$116K - $166K 
+Gopuff,Software Development Test Engineer - Electrical IoT Devices,"Foxborough, MA",$162K - $284K 
+3R Info,Software Engineer,"Arlington, VA",$125K - $200K 
+3R Info,Software Engineer,"Canton, MI",$93K - $132K 
+"7-Eleven, Inc.",Software Engineer,"Irving, TX",$85K - $150K 
+Abbott Laboratories,Software Engineer,"Austin, TX",$144K - $200K 
+Acuity Brands,Software Engineer,"Dahlgren, VA",$162K - $244K 
+"Adams, Inc.",Software Engineer,Tennessee,$85K - $120K 
+Adobe,Software Engineer,"Lehi, UT",$142K - $178K 
+Adobe,Software Engineer,"Washington, DC",$68K - $80K 
+AHU Technologies,Software Engineer,"Newark, DE",$130K - $160K 
+Airgas,Software Engineer,"Lehi, UT",$83K - $107K 
+ALSTOM,Software Engineer,"Pittsburgh, PA",$160K - $250K 
+American AgCredit,Software Engineer,"Boston, MA",$85K - $104K 
+Amex,Software Engineer,"Louisville, KY",$79K - $119K 
+Annapurna Labs (U.S.) Inc.,Software Engineer,"Albuquerque, NM",$84K 
+AppLovin,SOFTWARE ENGINEER,"Washington, DC",$15.69 Per Hour 
+Aptiv plc,Software Engineer,"Troy, MI",$75K - $118K 
+"Availity, LLC.",Software Engineer,Colorado,$86K - $127K 
+BAE Systems,Software Engineer,"Herndon, VA",$62K - $105K 
+Bigbear.ai,Software Engineer,"Columbia, MD",$120K - $130K 
+Broadridge,Software Engineer,"Columbia, MD",$105K - $160K 
+Brown and Caldwell,Software Engineer,"Atlanta, GA",$79K - $126K 
+Burst Inc.,Software Engineer,"Seattle, WA",$115K - $166K 
+Camelot Integrated Solutions Inc.,Software Engineer,"Monument, CO",$120K - $150K 
+Capgemini,Software Engineer,"Santa Clara, CA",$95K - $147K 
+Captivation Software,Software Engineer,"Bridgewater, NJ",$129K - $159K 
+Captivation Software,Software Engineer,"San Jose, CA",$80K - $133K 
+"CARECRAFT, INC",Software Engineer,"Carlsbad, CA",$125K - $178K 
+Castellum Inc,Software Engineer,"Patuxent River, MD",$90K - $180K 
+Cephas,Software Engineer,"Melbourne, FL",$114K - $182K 
+Cisco Systems,Software Engineer,"Conyers, GA",$85K - $104K 
+Cisco Systems,Software Engineer,"Jersey City, NJ",$87K - $124K 
+Cloud Software Group,Software Engineer,"Naperville, IL",$97K - $145K 
+Colonial Pipeline Company,Software Engineer,"Alpharetta, GA",$143K - $191K 
+Crafty,Software Engineer,"Chicago, IL",$101K - $168K 
+CTC Group,Software Engineer,"Fort Meade, MD",$78K - $118K 
+CVS Health,Software Engineer,"Denver, CO",$129K 
+DCS Corp,Software Engineer,"Chantilly, VA",$160K - $194K 
+Decision Six,Software Engineer,United States,$124K - $211K 
+"Delta Air Lines, Inc.",SOFTWARE ENGINEER,"Aberdeen Proving Ground, MD",$125K - $140K 
+DLRdmv,Software Engineer,"Dallas, TX",$110K - $160K 
+eimagine,Software Engineer,United States,$65K - $90K 
+Epsilon,Software Engineer,"Dearborn, MI",$79K - $125K 
+Fanatics Inc.,Software Engineer,"San Jose, CA",$105K - $146K 
+Fanatics Inc.,Software Engineer,"Boise, ID",$109K - $219K 
+Featurespace,Software Engineer,"Atlanta, GA",$82K - $92K 
+Federal Reserve Bank of Dallas,Software Engineer,"Baltimore, MD",$104K - $348K 
+FLASH Technology Group,Software Engineer,"San Mateo, CA",$84K - $157K 
+GE Appliances,Software Engineer,"Redmond, WA",$105K - $155K 
+Genesys,Software Engineer,"Mount Laurel, NJ",$95K - $143K 
+Gundersen Health System,Software Engineer,"Lorton, VA",$85K - $150K 
+Harvard University,Software Engineer,"Boston, MA",$89K - $125K 
+"HealthMine Services, Inc.",Software Engineer,Remote,$54K - $79K 
+Hertz,Software Engineer,"Seattle, WA",$124K - $234K 
+Hewlett Packard,Software Engineer,"Spring, TX",$72K - $144K 
+Hewlett Packard,Software Engineer,"Beavercreek, OH",$86K - $128K 
+Honeywell,Software Engineer,United States,$172K - $223K 
+"Hottinger, Bruel & Kjaer",Software Engineer,"Pompano Beach, FL",$77K - $116K 
+"ICR, Inc.",Software Engineer,"Carol Stream, IL",$90K - $180K 
+Inabia Software & Consulting Inc.,Software Engineer,Remote,$76K - $175K 
+Ingrain Systems Inc.,SOFTWARE ENGINEER,"Jamesburg, NJ",$95K - $125K 
+IntelliBridge LLC,Software Engineer,"Peoria, IL",$79K - $130K 
+IntraFi Network,Software Engineer,"Elkridge, MD",$121K - $181K 
+Invisible Technologies,Software Engineer,"Brooklyn, NY",$80K - $111K 
+IPG Photonics,Software Engineer,"Oxford, MA",$101K - $144K 
+"Jason Pharmaceuticals, Inc.",Software Engineer,"McLean, VA",$127K - $184K 
+Leader Communications Inc,Software Engineer,"Hill AFB, UT",$142K - $162K 
+Legrand AV,Software Engineer,Minneapolis-Saint Paul,$70K - $135K 
+Lynker Corporation,Software Engineer,"Stennis Space Center, MS",$78K - $129K 
+McIntire Solutions,Software Engineer,"Auburn Hills, MI",$103K - $133K 
+Medius,Software Engineer,"Jacksonville, FL",$115K - $161K 
+Microsoft,Software Engineer,"Redmond, WA",$70K - $95K 
+Microsoft,Software Engineer,"Redmond, WA",$90K - $117K 
+Microsoft,Software Engineer,"Moorpark, CA",$94K - $128K 
+Movius Interactive Corporation,SOFTWARE ENGINEER,"Seattle, WA",$100K - $145K 
+NationMind Infoservices Pvt Ltd,Software Engineer,Florida,$53K - $103K 
+Nautilus Hyosung America Inc,Software Engineer,"Irving, TX",$111K - $184K 
+Nava,Software Engineer,"Indian Head, MD",$91K - $126K 
+Navrit Creation,Software Engineer,"Lexington, SC",$78K - $131K 
+NCR,Software Engineer,"Charlotte, NC",$147K - $180K 
+NeuroPace,Software Engineer,"Lincoln, NE",$110K - $157K 
+No.Inc,Software Engineer,"Baltimore, MD",$91K - $122K 
+Northwestern Mutual,Software Engineer,"Franklin, WI",$114K - $152K 
+NVIDIA,Software Engineer,"Apopka, FL",$112K - $196K 
+Ocean Power Technologies Inc,Software Engineer,United States,$107K - $192K 
+OceanFrogs,Software Engineer,"Rockville, MD",$93K - $130K 
+OpenAI,Software Engineer,"Washington, DC",$112K - $152K 
+Oracle,Software Engineer,"Carlisle, PA",$140K - $150K 
+Peterson Technologies,Software Engineer,"Owings Mills, MD",$102K - $150K 
+"Preco, LLC",Software Engineer,"Somerset, WI",$62K - $106K 
+Qualtrics,Software Engineer,"Lenexa, KS",$129K - $224K 
+Raytheon,Software Engineer,"Cambridge, MA",$79K - $168K 
+RealmOne,Software Engineer,United States,$95K - $152K 
+Resilio Inc.,Software Engineer,"Redwood City, CA",$100K - $110K 
+REV Robotics,Software Engineer,"Burtonsville, MD",$116K - $128K 
+RingCentral,Software Engineer,"Belmont, CA",$104K - $161K 
+RippleMatch Opportunities,Software Engineer,"Herndon, VA",$99K - $134K 
+Rippling,Software Engineer,"Dayton, OH",$74K - $131K 
+Riverside Research Institute,Software Engineer,"Fairborn, OH",$79K - $120K 
+S&S Activewear LLC,Software Engineer,"Patuxent River, MD",$116K - $204K 
+Sagitec,Software Engineer,"Saint Paul, MN",$165K - $209K 
+Salesforce,Software Engineer,Remote,$154K - $279K 
+Samsung Electronics,Software Engineer,"Mountain View, CA",$77K - $182K 
+Sasken,Software Engineer,United States,$71K - $112K 
+SCD Information Technology,Software Engineer,"Dallas, TX",$78K - $104K 
+Scholarly,Software Engineer,United States,$81K - $123K 
+"Signature Science, LLC",Software Engineer,"Egg Harbor Township, NJ",$73K - $92K 
+Smart IMS,Software Engineer,"Austin, TX",$74K - $107K 
+Software Engineering Institute,Software Engineer,"Pittsburgh, PA",$116K - $184K 
+Solvere Technical Group,Software Engineer,"Fall River, MA",$10K - $20K 
+Squarespace,Software Engineer,"Dearborn, MI",$120K - $290K 
+State Street,Software Engineer,"Highlands Ranch, CO",$145K - $190K 
+State Street,Software Engineer,"Burlington, MA",$94K - $154K 
+STRATASCORP,Software Engineer,"Meridian, ID",$58K - $103K 
+Strategic Thermal Labs,Software Engineer,"Georgetown, TX",$116K - $163K 
+"Summit Technologies, Inc.",Software Engineer,"Springfield, MA",$48K - $89K 
+Super Micro Computer,Software Engineer,"San Jose, CA",$117K - $161K 
+Super Micro Computer,Software Engineer,"San Jose, CA",$73K - $116K 
+Synergy ECP,Software Engineer,"Annapolis Junction, MD",$122K - $147K 
+TC Energy,Software Engineer,"Annapolis Junction, MD",$80K - $90K 
+TDI Technologies,Software Engineer,"Annapolis Junction, MD",$117K - $160K 
+"Technical Intelligence Solutions, LLC",Software Engineer,"Crystal City, VA",$68K - $120K 
+Teradyne,Software Engineer,"Berthoud, CO",$65K - $118K 
+The Swift Group,Software Engineer,"McLean, VA",$80K - $150K 
+The Swift Group,Software Engineer,"Columbia, MD",$96K - $146K 
+Thermoflow,Software Engineer,"Dahlgren, VA",$94K - $117K 
+Tickrs Clearing,Software Engineer,"Irvine, CA",$138K - $189K 
+Trane Technologies,Software Engineer,"Bethpage, NY",$86K - $139K 
+Two Six Technologies,Software Engineer,"Tysons Corner, VA",$100K - $165K 
+Two Six Technologies,Software Engineer,"Herndon, VA",$61K - $147K 
+Vensit,Software Engineer,"Sayreville, NJ",$123K - $160K 
+ViewSoft,Software Engineer,"Manassas, VA",$68K - $94K 
+Vitesco Technologies Group AG,Software Engineer,"Seguin, TX",$85K - $108K 
+"Vizient, Inc.",Software Engineer,"Annapolis Junction, MD",$119K - $142K 
+W R Systems,Software Engineer,"Dahlgren, VA",$95K - $134K 
+West Bend Insurance Company,Software Engineer,"West Bend, WI",$79K - $109K 
+WR Systems,Software Engineer,"Jersey City, NJ",$77K - $125K 
+WSSC Water,Software Engineer,"Washington, DC",$181K - $212K 
+XL Softek,Software Engineer,"Washington, DC",$107K - $150K 
+Vonnen,Software Engineer - 1 (Kubernetes/Python),"Annapolis Junction, MD",$150K - $200K 
+Calspan Corporation,Software Engineer - 3 (JavaScript/Go/Python),"Annapolis Junction, MD",$135K - $247K 
+ASUS Computer International,Software Engineer - AI,"Hillsboro, OR",$96K - $137K 
+Lufburrow & Co,"Software Engineer - API, Java, Spring Boot","Buffalo, NY",$114K - $145K 
+Independent Software,Software Engineer - Apprentice,United States,$112K - $141K 
+"Modern Technology Solutions, Inc.",Software Engineer - Associate,"Chantilly, VA",$124K - $234K 
+CEDENT,Software Engineer - Backend Voice,"Fremont, CA",$53K - $96K 
+DaqScribe Solutions,Software Engineer - C/C++,"San Jose, CA",$95K - $170K 
+Millennium Management,Software Engineer - C#,"New York, NY",$135K - $216K 
+ASM International,"Software Engineer - C#, C++","Lawrenceville, GA",$115K - $159K 
+Workday,Software Engineer - Camera (Technical Leadership),"Redmond, WA",$300K - $450K 
+Equifax,Software Engineer - Career,"Alpharetta, GA",$95K - $146K 
+ShipperHQ,Software Engineer - Credit,"San Francisco, CA",$130K - $236K 
+Origence,Software Engineer - CUDL Modernization,Remote,$79K - $111K 
+Snowflake,Software Engineer - Database Engineering,"Bellevue, WA",$82K - $129K 
+Jacobs,Software Engineer - Digital Data Products,"Seattle, WA",$115K - $190K 
+Publix,Software Engineer - Enterprise Identity Services,"Hartford, CT",$133K - $193K 
+Zipongo,Software Engineer - Epic Integrations,Remote,$98K - $137K 
+Workday,"Software Engineer - Front End (Dashboard) - Aurora, CO","Aurora, CO",$130K - $160K 
+Solventum,Software Engineer - Front-end (Solventum),"Maplewood, MN",$128K - $192K 
+Mahlet,Software Engineer - Global Order Bank,"Dearborn, MI",$62K - $89K 
+Boston Children's Hospital,Software Engineer - HA (Hybrid),"Boston, MA",$102K - $173K 
+Boost Tech,Software Engineer - Hybrid,"Havre de Grace, MD",$101K - $155K 
+Fusion Innovation,Software Engineer - Hybrid,"Norcross, GA",$70K - $120K 
+Tesla,Software Engineer - Innovation,"Saint Paul, MN",$182K - $244K 
+Leidos,Software Engineer - IT Sustainability,"Seattle, WA",$120K - $150K 
+Chubb,Software Engineer - Java Springboot (DT),"Whitehouse Station, NJ",$102K - $134K 
+Grainger,"Software Engineer - Java, Zelle","Scottsdale, AZ",$70K - $115K 
+Experian,Software Engineer - Junior Level,"Annapolis Junction, MD",$81K - $99K 
+Volvo Group,Software Engineer - Level 1 (RR) RRTN-8319,"Annapolis Junction, MD",$117K - $216K 
+West Virginia University,Software Engineer - Libraries,"Morgantown, WV",$120K - $150K 
+Ahold Delhaize USA,Software Engineer - Martech,"Carlisle, PA",$94K - $133K 
+Cummings Aerospace Inc,Software Engineer - Mid Level,"Annapolis Junction, MD",$115K - $165K 
+Topaz Labs,Software Engineer - ML Performance / HPC,"Dallas, TX",$90K - $119K 
+Truveta,Software Engineer - Normalization,"Seattle, WA",$164K - $182K 
+TRU47,Software Engineer - Perception ML Ops,"Boston, MA",$169K - $225K 
+Geon Technologies,"Software Engineer - PubSub, Cash App","San Francisco, CA",$95K - $115K 
+"Stefanini, Inc",Software Engineer - Redis,"Irving, TX",$102K - $148K 
+Akamai,Software Engineer - Remote,United States,$173K 
+Snowflake,Software Engineer - Snowpark,"Bellevue, WA",$113K - $150K 
+WEG Electric Corp,Software Engineer - Wind,"Barre, VT",$80K 
+OpenAI,Software Engineer – Customer Payments Support,"Lakeland, FL",$85K - $95K 
+Oliver Wyman Group,Software Engineer – Senior Consultant Level - Tink,"Austin, TX",$76K - $155K 
+Bank of America,Software Engineer (All Levels),"McLean, VA",$75K - $131K 
+Noblis,Software Engineer (All Levels),"Chantilly, VA",$77K - $87K 
+TikTok,Software Engineer (BMS),United States,$68K - $104K 
+Roche,Software Engineer (Customer-Facing Applications),"Arlington, VA",$65K - $101K 
+Nodal Exchange,Software Engineer (Expert),"Herndon, VA",$81K - $164K 
+Huntington Ingalls Industries Inc.,Software Engineer (Hybrid) - 19943,"Columbia, MD",$136K - $187K 
+JPMorgan Chase & Co,Software Engineer (ID),United States,$142K - $183K 
+Atlas Copco Tools & Assembly Systems LLC,Software Engineer (Job ID:3425),"Huntsville, AL",$70K - $108K 
+Staffed4U,Software Engineer (Level 0 - Level II),"Annapolis Junction, MD",$110K - $140K 
+Gomez & Companies,Software Engineer (Mid-level),United States,$98K - $145K 
+Veracity Engineering,Software Engineer (multiple openings),"Fort Collins, CO",$99K - $137K 
+Innovative Defense Technologies (IDT),Software Engineer (One Year Only),"Wilton Woods, VA",$92K - $131K 
+Teradyne,Software Engineer (Onsite),"Columbia, MD",$248K - $385K 
+Fetch Package,Software Engineer (Oracle Database Expertise),"Bridgewater, NJ",$101K - $144K 
+Zoox,Software Engineer (Python),United States,$82K - $119K 
+WALGREENS,Software Engineer (RxR),"Deerfield, IL",$76K - $121K 
+Splunk,Software Engineer (US Remote Available),Remote,$125K 
+DAIKIN COMFORT TECHNOLOGIES MFG LP,Software Engineer / Simulation - Virtual Prototyping,"San Jose, CA",$213K - $293K 
+"JRC Integrated Systems, LLC",Software Engineer | Front End Developer,"Onalaska, WI",$82K - $114K 
+CVS Health,Software Engineer | The Points Guy,"San Juan, PR",$123K - $196K 
+CyberCore Technologies,Software Engineer 0,"Annapolis Junction, MD",$85K - $113K 
+"Canon Medical Research USA, Inc.",Software Engineer 0 - Java/React/Docker/AWS,"Annapolis Junction, MD",$108K - $199K 
+CyberCore Technologies,Software Engineer 1,Maryland,$148K - $230K 
+"Trusted Space, Inc.",Software Engineer 1,"Columbia, MD",$66K - $112K 
+Harley-Davidson,Software Engineer 2,United States,$98K - $147K 
+Metas Solutions,Software Engineer 2 - DevOps,"Annapolis Junction, MD",$95K - $133K 
+INTEL,"Software Engineer 2 - Mainframe (Cobol, JCL, VSAM)","Brookfield, WI",$310K - $465K 
+Innovative Defense Technologies (IDT),Software Engineer 3,"Annapolis Junction, MD",$65K - $112K 
+Intone Networks,SOFTWARE ENGINEER 3,"Chatsworth, CA",$163K - $294K 
+Bertrandt,Software Engineer 3 - Front End (contract),"El Segundo, CA",$125K - $208K 
+Two Six Technologies,Software Engineer Associate Manager - National General,Remote,$80K - $148K 
+JBT Corporation,Software Engineer C#,"Chalfont, PA",$94K - $129K 
+Activision,Software Engineer for Mobile Robots,"San Jose, CA",$67K - $112K 
+Afterpay,Software Engineer I,"Houston, TX",$161K - $215K 
+Fairfax County Public Schools,Software Engineer I,"Laurel, MD",$106K - $125K 
+Honeywell,Software Engineer I,"Aguadilla, PR",$91K - $135K 
+NVIDIA,Software Engineer I,"Richardson, TX",$83K - $114K 
+Vibrint,Software Engineer I,"Annapolis Junction, MD",$80K - $120K 
+Vibrint,Software Engineer I (Python Developer),United States,$70K - $120K 
+University of Florida,Software Engineer I/II,Florida,$90K - $116K 
+Antithesis,Software Engineer II,"Minneapolis, MN",$102K - $138K 
+Arch Capital Group Ltd.,Software Engineer II,"Greensboro, NC",$126K - $234K 
+Boeing,Software Engineer II,"New York, NY",$81K - $131K 
+Chewy,Software Engineer II,"Bellevue, WA",$74K - $111K 
+CNH Industrial,Software Engineer II,Remote,$86K - $136K 
+CVS Health,Software Engineer II,"Wilmington, DE",$76K - $128K 
+dōTERRA International,Software Engineer II,Utah,$85K - $114K 
+Fanatics Inc.,Software Engineer II,"Sylmar, CA",$169K 
+Hewlett Packard,Software Engineer II,"Charlotte, NC",$97K - $126K 
+Laiba Technologies,Software Engineer II,"Southern Pines, NC",$73K - $110K 
+PSEG,Software Engineer II,"Johnston, IA",$78K - $133K 
+RELX,Software Engineer II,Georgia,$81K - $118K 
+Savannah River Mission Completion,SoftWare Engineer II,"O Fallon, MO",$89K - $113K 
+Uber Freight,Software Engineer II,"Chicago, IL",$84K - $129K 
+University of Maryland,Software Engineer II,"San Diego, CA",$167K - $296K 
+University of Vermont,Software Engineer II,"Mason, OH",$159K - $175K 
+USAA,Software Engineer II,"Indianola, PA",$50K - $90K 
+Vertafore,Software Engineer II,"Melville, NY",$87K - $119K 
+State Street,"Software Engineer II - .Net, C#, Azure","Phoenix, AZ",$93K - $186K 
+JBT Corporation,Software Engineer II - Automated Reasoning and Testing,"Redmond, WA",$80K - $180K 
+CSX,Software Engineer II - Service Now,"Jacksonville, FL",$70K - $109K 
+Collaborative Robotics,Software Engineer II - Uber Eats,"San Francisco, CA",$57K - $96K 
+WHOOP,"Software Engineer II (Backend, Health)","Boston, MA",$94K - $148K 
+Cedar Inc,Software Engineer II (Communications Platform),"New York, NY",$108K - $140K 
+Collins Aerospace,Software Engineer II (Hybrid or Remote Possible),"Idaho Falls, ID",$130K - $165K 
+OpenAI,"Software Engineer II (inSITE) - ""W-TRS""","Orlando, FL",$82K - $209K 
+Microchip Technology,"Software Engineer II, (Java/AWS)",United States,$139K - $169K 
+NORC at the University of Chicago,"Software Engineer II, Android",United States,$104K - $166K 
+M&T Bank,"Software Engineer II, C++ Backend","Palo Alto, CA",$141K - $211K 
+"Aflac, Incorporated",Software Engineer III,Remote,$93K - $112K 
+Cardlytics,Software Engineer III,"Menlo Park, CA",$124K - $169K 
+Duquesne Light,Software Engineer III,"Pittsburgh, PA",$88K - $111K 
+f5,Software Engineer III,"Seattle, WA",$103K - $144K 
+M&T Bank,Software Engineer III,"Wilmington, DE",$62K - $107K 
+Synergy ECP,Software Engineer III,"San Jose, CA",$108K - $146K 
+Themis Insight,Software Engineer III,"New York, NY",$130K - $270K 
+Uber Freight,Software Engineer III - Mobile (Multiple Openings),"San Francisco, CA",$101K - $160K 
+Cedar Inc,Software Engineer III (Payment Workflows),"New York, NY",$56K - $83K 
+Roku,"Software Engineer III, Android","Culver City, CA",$101K - $139K 
+"Crunchyroll, LLC","Software Engineer III, Payments","San Francisco, CA",$74K - $118K 
+Wise,Software Engineer in Test,"Westlake, TX",$195K - $230K 
+Toyota Research Institute,Software Engineer in Testing,"Canton, MI",$168K 
+Cotiviti,Software Engineer Instructor,"Denver, CO",$83K - $124K 
+9th networks Inc,Software Engineer IV,"Melbourne, FL",$107K - $174K 
+MedImpact Healthcare Systems,Software Engineer IV,"San Diego, CA",$83K - $131K 
+T. Rowe Price,Software Engineer IV,"Phoenix, AZ",$66K - $109K 
+AnaVation,Software Engineer IV - Java Fullstack,Indiana,$75K - $102K 
+Mochi Health,Software Engineer IV (Success Factors - Employee Central Payroll),"Lake Forest, IL",$92K - $124K 
+Visa,Software Engineer Lead,"Moorpark, CA",$86K - $145K 
+IAB Solutions LLC,Software Engineer Level 3,"Fort Meade, MD",$110K - $154K 
+UCare,Software Engineer Senior â€“ Azure,"Minneapolis, MN",$182K - $273K 
+"J. Paul Getty Trust, The",Software Engineer Sr,"Los Angeles, CA",$72K - $113K 
+UCare,Software Engineer Sr. â€” Net,"Minneapolis, MN",$89K - $129K 
+Disney Entertainment & ESPN Technology,SOFTWARE ENGINEER TRAINEE,"Oyster Bay, NY",$128K - $179K 
+Consensus Health,Software Engineer Video,"San Francisco, CA",$107K - $145K 
+S3,Software Engineer- 826245,"Stennis Space Center, MS",$56K - $88K 
+Corteva,Software Engineer- Backend,"Fremont, CA",$122K - $184K 
+Movius Interactive Corporation,Software Engineer- Frontend,"Fremont, CA",$61K - $110K 
+Dallas Area Rapid Transit,Software Engineer-BI,"Dallas, TX",$77K - $121K 
+Zelis,Software Engineer-Mid Level,"Largo, FL",$90K - $145K 
+Microsoft,"Software Engineer, Ads (Quests)","San Francisco, CA",$124K - $155K 
+Athenahealth,"Software Engineer, athenaCollector – RCM Rules","Boston, MA",$192K - $288K 
+Bryn Neil,"Software Engineer, Back-End",United States,$144K - $288K 
+"deciBel Research, Inc.","Software Engineer, Backend","San Francisco, CA",$103K - $172K 
+PayPal,"Software Engineer, Backend","San Jose, CA",$72K - $119K 
+Snapchat,"Software Engineer, C++","Los Angeles, CA",$69K - $109K 
+Hudson River Trading,"Software Engineer, C++, 3+ Years of Experience","Los Angeles, CA",$73K - $108K 
+Clarity Innovations,"Software Engineer, Data Engineering",United States,$100K 
+Electronic Warfare Associates,"Software Engineer, Engineering Acceleration","San Francisco, CA",$82K - $118K 
+Verily,"Software Engineer, Enterprise Frontend","San Bruno, CA",$60K - $90K 
+Alterra Mountain Company,"Software Engineer, Full Stack","San Francisco, CA",$163K - $200K 
+Parabola,"Software Engineer, Full Stack",United States,$66K - $94K 
+Snapchat,"Software Engineer, Fullstack, 1+ Years of Experience","Los Angeles, CA",$97K - $145K 
+OpenAI,"Software Engineer, Hardware Health","San Francisco, CA",$78K - $121K 
+Afterpay,"Software Engineer, Incentive","Seattle, WA",$129K - $174K 
+Index Engines Inc.,"Software Engineer, Incentive","Seattle, WA",$144K - $198K 
+Topaz Labs,"Software Engineer, Infrastructure","Dallas, TX",$77K - $136K 
+Dupli Envelope & Graphics,"Software Engineer, Innovation Lab","San Francisco, CA",$165K - $215K 
+Cityblock Health,"Software Engineer, Instrumentation","Madison, WI",$90K - $110K 
+"Clarity Innovations, LLC","Software Engineer, Mobile (React Native)","Denver, CO",$80K - $110K 
+Arcadia Science,"Software Engineer, Product","Berkeley, CA",$80K - $100K 
+Werfen,"Software Engineer, Robotics","Santa Clara, CA",$98K - $145K 
+NCR Atleos,"Software Engineer, Tool & Infrastructure, Reliability & Test","Palo Alto, CA",$222K 
+Hasbro,"Software Engineer, Unreal Engine","Renton, WA",$87K - $116K 
+Synergy ECP,"Software Engineer, Workflow Orchestration","Foster City, CA",$81K - $101K 
+Smart IMS,Software Engineer(Entry/Experienced) SPA,"Spartanburg, SC",$75K - $150K 
+"US AMR-Jones Lang LaSalle Americas, Inc.",Software Engineering,"San Francisco, CA",$86K - $121K 
+ASEC,Software Engineering Co-op (Summer/Fall 2025) (Onsite),"Cedar Rapids, IA",$115K - $154K 
+"Kaseware, Inc.",Software Engineering Co-op_Summer 2025,"Louisville, KY",$230K - $280K 
+EAI Technologies,Software Engineering LMTS,"Bellevue, WA",$105K - $130K 
+Johns Hopkins University,Software Engineering/Electrical Engineering Co-op - Fall 2024 (US Persons),"Mason, OH",$100K - $130K 
+Artera Technologies,Software Engineers,"Annapolis Junction, MD",$70K - $116K 
+Fusion Plus Solutions Inc.,Software Engineers,"Edison, NJ",$170K - $200K 
+kasmo cloud solutions,Software Engineers,"Suwanee, GA",$215K - $220K 
+Sahbi Systems,Software Engineers,Alabama,$80K - $99K 
+YouTube,Software Integration & Test Engineer,"Solon, OH",$132K - $190K 
+Tickets.com,"Software Integration Engineer, Junior","Fort Meade, MD",$180K - $260K 
+Powermind Solutions,Software Machine Learning Engineer,"North Reading, MA",$129K - $193K 
+Yellow Duck Technologies Inc.,Software Performance Engineer,"North Reading, MA",$104K - $348K 
+Walmart Advanced Systems and Robotics,Software Process Engineer,"Fort Wayne, IN",$118K - $142K 
+Discord,Software Programmer,"Santa Clara, CA",$88K - $173K 
+WALGREENS,Software QA Engineer,"San Jose, CA",$140K - $145K 
+InterImage,Software QA Engineer and Tester,"Atlanta, GA",$120K - $150K 
+Digital Insight Printing,Software Quality Assurance (Tester) Engineer,"Indianola, PA",$175K - $209K 
+Bose,"Software Quality Assurance Engineer (Level 6), Automotive",United States,$155K - $221K 
+Independent Software,Software Quality Assurance Engineer & Tester,"Atlanta, GA",$81K - $118K 
+Adobe,"Software Quality Assurance Engineer, Assistance Vice President","Quincy, MA",$120K 
+Coinbase,Software Quality Engineer,"Fort Collins, CO",$165K - $215K 
+KAPSCH,Software Quality Engineer,"Glen Cove, NY",$73K - $127K 
+Jack Henry & Associates,Software Release Engineer,United States,$100K 
+Forterra,Software Resident Engineer,"Auburn Hills, MI",$68K - $102K 
+ASCENDING,Software Solutions Engineer – Multiple Levels,"Oklahoma City, OK",$112K - $177K 
+LSEG (London Stock Exchange Group),Software Support Engineer,"Syracuse, NY",$102K - $138K 
+Workiva,Software Support Engineer,Remote,$61K - $104K 
+LinQuest Corporation,"Software System Engineer (C++, JAVA background)","Warren, MI",$119K - $173K 
+Plaid,Software Systems Engineer,"Fort Belvoir, VA",$98K - $135K 
+Zurn Elkay Water Solutions,"Software Systems Engineer - Mason, OH","Mason, OH",$144K - $196K 
+TENICA and Associates LLC,Software Systems Engineer TS/SCI CI poly,"Las Cruces, NM",$55K - $140K 
+Literati,Software Systems Engineer/DevOps Engineer,"Chantilly, VA",$84K - $110K 
+"Clarity Innovations, LLC",Software Test Engineer,"Dearborn, MI",$160K - $225K 
+ERPA,Software Test Engineer,"Dublin, OH",$147K - $186K 
+NetApp,Software Test Engineer,"Kennedy Space Center, FL",$140K - $216K 
+Revenue Management Solutions Llc,Software Verification Engineer,"Exton, PA",$129K - $162K 
+CSL SOFTWARE SOLUTIONS,Software/Database Developer,"Burlington, VT",$74K - $101K 
+Caterpillar,Solutions Engineer,United States,$184K - $337K 
+Hubbell Incorporated,Sr Assoc Software Engineer,"Avon, CT",$95K - $126K 
+360care,"Sr Associate Software Engineer, Database as a Service","Atlanta, GA",$75K - $126K 
+Fanatics Inc.,Sr Software Development Engineer,"Buffalo Grove, IL",$93K - $129K 
+Adtran,Sr Software Engineer,"New York, NY",$109K - $141K 
+Amazon.com Services LLC,Sr Software Engineer,"Columbia, MD",$80K - $113K 
+Coca-Cola,Sr Software Engineer,"Seattle, WA",$74K - $125K 
+Cultura Technologies Inc,Sr Software Engineer,Remote,$104K - $153K 
+Snyk,Sr Software Engineer,"Lehi, UT",$120K - $207K 
+Trellint,Sr Software Engineer,"Annapolis Junction, MD",$90K - $104K 
+M&T Bank,Sr Software Engineer - Data,"Bellevue, WA",$133K - $143K 
+Harvard University,Sr Software Engineer (Back-end),"New York, NY",$62K - $98K 
+Braum's,Sr. DevOps Engineer,Remote,$102K - $159K 
+Amazon.com Services LLC,Sr. Front End Engineer (React),"Charlotte, NC",$65K - $107K 
+Software Productivity Strategists,Sr. Full Stack Software Engineer,"Greenwood Village, CO",$130K - $270K 
+"Akina, Inc.",Sr. Software Engineer,"Columbia, MD",$64K - $128K 
+BAE Systems,Sr. Software Engineer,Remote,$66K - $116K 
+Caelum Research Corporation,Sr. Software Engineer,"Lehi, UT",$90K - $150K 
+Fractal Analytics,Sr. Software Engineer,California,$79K - $117K 
+"ICR, Inc.",Sr. Software Engineer,Remote,$92K - $132K 
+Innovien Solutions,Sr. Software Engineer,"Atlanta, GA",$116K - $150K 
+PFF,Sr. Software Engineer,Remote,$147K - $189K 
+World Vision USA,Sr. Software Engineer,United States,$115K - $160K 
+DCS Corp,Sr. Software Engineer - Site Reliability,"Austin, TX",$49K - $84K 
+Space Systems Integration,"Sr. Software Engineer, Backend, Factory Software","Fremont, CA",$103K - $146K 
+Intone Networks,"Sr. Software Engineer, HBS Online","Boston, MA",$80K - $113K 
+Diverse Career Solutions,Staff Software Engineer,New York State,$100K - $115K 
+Kaleido,Staff Software Engineer,"Atlanta, GA",$90K - $187K 
+"Hawaiian Airlines, Inc.",Staff Software Engineer - Documents,United States,$80K - $123K 
+ByteDance,Staff Software Engineer (Remote),Texas,$180K - $339K 
+Micron,"Staff Software Engineer, At Work","Seattle, WA",$123K - $175K 
+First American Financial Corporation,"Staff Software Engineer, Backend, Factory Software","Fremont, CA",$94K - $129K 
+ISPA Technology,"Staff Software Engineer, Machine Learning, YouTube Music","New York, NY",$90K - $143K 
+Tuvoli,System Software Engineer,"San Jose, CA",$78K 
+Amex,System Software Engineer – Autonomous Vehicles Platform,"Santa Clara, CA",$100K - $200K 
+CTC Group,Systems Application Engineer II - Software,"Secaucus, NJ",$153K - $225K 
+Whisker,Systems Software Engineer,"New York, NY",$110K - $190K 
+Amex,Technical Support Engineer (Endpoint Software),Virginia,$100K - $250K 
+Northrop Grumman,Vehicle Software and Diagnostics Tool Test Engineer,"Mount Vernon, WA",$110K - $120K 
+Recruiting From Scratch,"Vice President, Back-End Engineer I","Lake Mary, FL",$90K - $115K 
+SNC,Video Software Engineer,"Lexington, MA",$160K - $385K 
+Movius Interactive Corporation,"VP, Software Engineering",United States,$122K - $172K 
+JYG Innovations,Web Developers,"Frederick, MD",$108K - $200K 
+Plaid,WordPress Full Stack Engineer (React),Texas,$102K - $149K 
+Persistent Systems,Workday Software Engineer,United States,$141K - $239K 
+"Garmin International, Inc.",Yardi Enterprise Software Support Engineer - Hybrid Remote,"Bloomfield Hills, MI",$70K - $85K 
