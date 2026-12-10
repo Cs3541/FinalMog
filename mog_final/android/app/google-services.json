@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "178924874066",
+    "project_id": "mog-final",
+    "storage_bucket": "mog-final.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178924874066:android:313dffcb02e8beb528728b",
+        "android_client_info": {
+          "package_name": "com.example.mog_final"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "178924874066-0ddmnb8a7tlg0obvr5ccofffkp737908.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAl8RW8x-S0ggm9bW3YM-6Zw-GasDm8b3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "178924874066-0ddmnb8a7tlg0obvr5ccofffkp737908.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
