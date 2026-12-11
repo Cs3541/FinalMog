@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'views/job_search_screen.dart';
+import 'views/settings_screen.dart';
 
-const _blue = Color(0xFF246BFD);
-const _navy = Color(0xFF142447);
 const _pageBackground = Color(0xFFF4F7FF);
 
 class MainNavigation extends StatefulWidget {
@@ -17,11 +16,11 @@ class _MainNavigationState extends State<MainNavigation> {
 
   final List<Widget> _titles = [
     const Text('Home'),
-    JobSearchScreen(),
+    const JobSearchScreen(),
     const Text('Calendar'),
     const Text('Career goals'),
     const Text('Videos'),
-    const Text('Settings'),
+    const SettingsScreen(),
   ];
 
   @override
