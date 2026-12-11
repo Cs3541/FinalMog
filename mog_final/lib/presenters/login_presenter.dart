@@ -1,41 +1,25 @@
-import 'package:google_sign_in/google_sign_in.dart';
-
+import 'package:firebase_auth/firebase_auth.dart';
 import '../models/auth_model.dart';
 
 class LoginPresenter {
-  final AuthModel _authModel;
-  bool isLoading = false;
-  String? errorMessage;
-
-  LoginPresenter(this._authModel);
+  User? user;
+  String? error;
 
   Future<void> signInWithGoogle() async {
-    isLoading = true;
-    errorMessage = null;
+    error = null;
     try {
-      await _authModel.signInWithGoogle();
-    } on GoogleSignInException catch (e) {
-      if (e.code != GoogleSignInExceptionCode.canceled) {
-        errorMessage = 'Google sign-in failed: ${e.description ?? e.code.name}';
-      }
+      user = await AuthModel.signInWithGoogle();
     } catch (e) {
-      errorMessage = 'Sign-in failed: $e';
+      error = 'Google sign-in failed: $e';
     }
-    isLoading = false;
   }
 
   Future<void> signInAsGuest() async {
-    isLoading = true;
-    errorMessage = null;
+    error = null;
     try {
-      await _authModel.signInAsGuest();
+      user = await AuthModel.signInAsGuest();
     } catch (e) {
-      errorMessage = 'Guest sign-in failed: $e';
+      error = 'Guest sign-in failed';
     }
-    isLoading = false;
-  }
-
-  Future<void> signOut() async {
-    await _authModel.signOut();
   }
 }
