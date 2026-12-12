@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+
+import 'views/career_goals_screen.dart';
 import 'views/job_search_screen.dart';
 import 'views/settings_screen.dart';
 
@@ -22,6 +26,32 @@ class _MainNavigationState extends State<MainNavigation> {
     const Text('Videos'),
     const SettingsScreen(),
   ];
+
+  @override
+  void initState() {
+    super.initState();
+    if (defaultTargetPlatform == TargetPlatform.android) {
+      _cancelScheduledNotifications();
+    }
+  }
+
+  Future<void> _cancelScheduledNotifications() async {
+    try {
+    } on PlatformException catch (error) {
+      if (!mounted) return;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted) return;
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              'Could not disable old device reminders: '
+              '${error.message ?? error.code}',
+            ),
+          ),
+        );
+      });
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -73,6 +103,9 @@ class _MainNavigationState extends State<MainNavigation> {
           ),
         ],
       ),
+      body: _selectedIndex == 2
+          ? const CareerGoalsScreen()
+          : const SizedBox.shrink(),
     );
   }
 }
