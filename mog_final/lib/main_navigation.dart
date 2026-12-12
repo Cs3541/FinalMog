@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
+
+import 'views/career_goals_screen.dart';
 
 const _blue = Color(0xFF246BFD);
 const _navy = Color(0xFF142447);
@@ -17,10 +21,36 @@ class _MainNavigationState extends State<MainNavigation> {
   static const _titles = [
     'Home',
     'Calendar',
-    'Career goals',
+    'Career Goals',
     'Videos',
     'Settings',
   ];
+
+  @override
+  void initState() {
+    super.initState();
+    if (defaultTargetPlatform == TargetPlatform.android) {
+      _cancelScheduledNotifications();
+    }
+  }
+
+  Future<void> _cancelScheduledNotifications() async {
+    try {
+    } on PlatformException catch (error) {
+      if (!mounted) return;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!mounted) return;
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              'Could not disable old device reminders: '
+              '${error.message ?? error.code}',
+            ),
+          ),
+        );
+      });
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -92,6 +122,9 @@ class _MainNavigationState extends State<MainNavigation> {
           ),
         ],
       ),
+      body: _selectedIndex == 2
+          ? const CareerGoalsScreen()
+          : const SizedBox.shrink(),
     );
   }
 }
