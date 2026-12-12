@@ -1,27 +1,36 @@
 import '../models/job_search_model.dart';
 
 class JobSearchPresenter {
-  final JobSearchModel _jobSearchModel;
+  final JobSearchModel _criteria;
+  List<JobSearchModel> _allJobs = [];
+  List<JobSearchModel> results = [];
+  bool isLoading = true;
 
-  JobSearchPresenter(this._jobSearchModel);
+  JobSearchPresenter(this._criteria);
 
-  // Method to get job title
-  String? get jobTitle => _jobSearchModel.jobTitle;
+  Future<void> loadJobs() async {
+    _allJobs = await JobSearchModel.loadJobs();
+    results = _allJobs;
+    isLoading = false;
+  }
 
-  // Method to get location
-  String? get location => _jobSearchModel.location;
+  void search() {
+    final minSalary = int.tryParse(_criteria.salaryRange?.trim() ?? '');
+    results = _allJobs.where((job) {
+      return _matches(job.jobTitle, _criteria.jobTitle) &&
+          _matches(job.location, _criteria.location) &&
+          _matches(job.company, _criteria.company) &&
+          (minSalary == null || (job.maxSalaryK ?? 0) >= minSalary);
+    }).toList();
+  }
 
-  // Method to get company
-  String? get company => _jobSearchModel.company;
+  bool _matches(String? value, String? query) {
+    final q = query?.trim().toLowerCase() ?? '';
+    if (q.isEmpty) return true;
+    return (value ?? '').toLowerCase().contains(q);
+  }
 
-  // Method to get job type
-  String? get jobType => _jobSearchModel.jobType;
-
-  // Method to get salary range
-  String? get salaryRange => _jobSearchModel.salaryRange;
-
-  // Method to convert presenter data to JSON
   Map<String, dynamic> toJson() {
-    return _jobSearchModel.toJson();
+    return _criteria.toJson();
   }
 }
