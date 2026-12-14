@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+import 'views/ai_career_search_screen.dart';
 import 'views/career_goals_screen.dart';
 import 'views/job_search_screen.dart';
 import 'views/settings_screen.dart';
@@ -21,8 +22,9 @@ class _MainNavigationState extends State<MainNavigation> {
   final List<Widget> _titles = [
     const Text('Home'),
     const JobSearchScreen(),
+    const AICareerSearchScreen(),
     const Text('Calendar'),
-    const Text('Career goals'),
+    const CareerGoalsScreen(),
     const Text('Videos'),
     const SettingsScreen(),
   ];
@@ -82,6 +84,11 @@ class _MainNavigationState extends State<MainNavigation> {
             label: 'Job Search',
           ),
           NavigationDestination(
+            icon: Icon(Icons.analytics_outlined),
+            selectedIcon: Icon(Icons.analytics_rounded),
+            label: 'AI Risk',
+          ),
+          NavigationDestination(
             icon: Icon(Icons.calendar_month_outlined),
             selectedIcon: Icon(Icons.calendar_month_rounded),
             label: 'Calendar',
@@ -103,9 +110,6 @@ class _MainNavigationState extends State<MainNavigation> {
           ),
         ],
       ),
-      body: _selectedIndex == 2
-          ? const CareerGoalsScreen()
-          : const SizedBox.shrink(),
     );
   }
 }
