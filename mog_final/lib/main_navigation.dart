@@ -22,7 +22,7 @@ class _MainNavigationState extends State<MainNavigation> {
     const Text('Home'),
     const JobSearchScreen(),
     const Text('Calendar'),
-    const Text('Career goals'),
+    const CareerGoalsScreen(),
     const Text('Videos'),
     const SettingsScreen(),
   ];
@@ -36,8 +36,7 @@ class _MainNavigationState extends State<MainNavigation> {
   }
 
   Future<void> _cancelScheduledNotifications() async {
-    try {
-    } on PlatformException catch (error) {
+    try {} on PlatformException catch (error) {
       if (!mounted) return;
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (!mounted) return;
@@ -103,9 +102,6 @@ class _MainNavigationState extends State<MainNavigation> {
           ),
         ],
       ),
-      body: _selectedIndex == 2
-          ? const CareerGoalsScreen()
-          : const SizedBox.shrink(),
     );
   }
 }
