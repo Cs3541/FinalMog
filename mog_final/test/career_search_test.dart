@@ -175,6 +175,29 @@ void main() {
     expect(find.text('Skill demand score'), findsOneWidget);
   });
 
+  testWidgets('career search opens AI risk for currently shown job titles', (
+    tester,
+  ) async {
+    await tester.pumpWidget(const MaterialApp(home: CareerSearchScreen()));
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    );
+    await tester.pump();
+    await tester.enterText(find.byType(TextField), 'Software Engineer');
+    await tester.pump();
+
+    await tester.tap(find.byTooltip(RegExp('Show AI risk for shown jobs')));
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    );
+    await tester.pump();
+
+    expect(find.text('AI Risk by Country'), findsOneWidget);
+    expect(find.text('India'), findsOneWidget);
+    expect(find.text('USA'), findsOneWidget);
+  });
+
   testWidgets('saved AI jobs can be compared from the saved jobs screen', (
     tester,
   ) async {
@@ -218,5 +241,38 @@ void main() {
 
     expect(find.text('Compare AI Jobs'), findsOneWidget);
     expect(find.text('Primary skill'), findsOneWidget);
+  });
+
+  testWidgets('saved AI jobs open their AI risk country comparison', (
+    tester,
+  ) async {
+    await SavedAiJobsModel().add(
+      const CareerListing(
+        title: 'Software Engineer',
+        country: 'USA',
+        experienceLevel: 'Senior',
+        educationLevel: 'Bachelor',
+        year: 2025,
+        salary: 100000,
+        primarySkill: 'Java',
+        skillDemandScore: 80,
+      ),
+    );
+
+    await tester.pumpWidget(const MaterialApp(home: SavedAiJobsScreen()));
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    );
+    await tester.pump();
+    await tester.tap(find.text('AI risk'));
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    );
+    await tester.pump();
+
+    expect(find.text('AI Risk by Country'), findsOneWidget);
+    expect(find.text('India'), findsOneWidget);
+    expect(find.text('USA'), findsOneWidget);
   });
 }
