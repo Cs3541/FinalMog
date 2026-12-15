@@ -4,8 +4,10 @@ import 'package:flutter/material.dart';
 
 import '../models/career_search_model.dart';
 import '../models/saved_ai_jobs_model.dart';
+import '../presenters/ai_risk_presenter.dart';
 import '../presenters/career_search_presenter.dart';
 import 'ai_job_comparison_screen.dart';
+import 'ai_risk_screen.dart';
 import 'saved_ai_jobs_screen.dart';
 import 'widgets/career_listing_card.dart';
 
@@ -19,6 +21,9 @@ class CareerSearchScreen extends StatefulWidget {
 class _CareerSearchScreenState extends State<CareerSearchScreen> {
   final _searchController = TextEditingController();
   final _presenter = CareerSearchPresenter();
+  late final _aiRiskPresenter = AiRiskPresenter(
+    careerSearchPresenter: _presenter,
+  );
   final _savedJobsModel = SavedAiJobsModel();
   Set<String> _savedJobIds = {};
   final Set<String> _updatingSavedJobIds = {};
@@ -95,6 +100,17 @@ class _CareerSearchScreenState extends State<CareerSearchScreen> {
       MaterialPageRoute<void>(builder: (context) => const SavedAiJobsScreen()),
     );
     if (mounted) unawaited(_loadSavedJobIds());
+  }
+
+  Future<void> _openAiRisk(CareerListing listing) async {
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (context) => AiRiskScreen(
+          positionTitle: listing.title,
+          presenter: _aiRiskPresenter,
+        ),
+      ),
+    );
   }
 
   void _toggleComparison(CareerListing job) {
@@ -382,6 +398,7 @@ class _CareerSearchScreenState extends State<CareerSearchScreen> {
                         )
                     ? null
                     : () => _toggleComparison(listing),
+                onAiRiskPressed: () => unawaited(_openAiRisk(listing)),
               );
             },
           ),
