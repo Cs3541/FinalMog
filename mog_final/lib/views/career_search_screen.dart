@@ -3,7 +3,11 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../models/career_search_model.dart';
+import '../models/saved_ai_jobs_model.dart';
 import '../presenters/career_search_presenter.dart';
+import 'ai_job_comparison_screen.dart';
+import 'saved_ai_jobs_screen.dart';
+import 'widgets/career_listing_card.dart';
 
 class CareerSearchScreen extends StatefulWidget {
   const CareerSearchScreen({super.key});
@@ -15,20 +19,110 @@ class CareerSearchScreen extends StatefulWidget {
 class _CareerSearchScreenState extends State<CareerSearchScreen> {
   final _searchController = TextEditingController();
   final _presenter = CareerSearchPresenter();
+  final _savedJobsModel = SavedAiJobsModel();
+  Set<String> _savedJobIds = {};
+  final Set<String> _updatingSavedJobIds = {};
+  final List<CareerListing> _comparisonSelection = [];
   String _query = '';
   String? _country;
   String? _experienceLevel;
   String? _educationLevel;
+  String? _primarySkill;
+  RangeValues? _skillDemandRange;
   bool _isLoading = true;
   String? _loadError;
 
   bool get _hasActiveFilters =>
-      _country != null || _experienceLevel != null || _educationLevel != null;
+      _country != null ||
+      _experienceLevel != null ||
+      _educationLevel != null ||
+      _primarySkill != null ||
+      _skillDemandRange != null;
 
   @override
   void initState() {
     super.initState();
     unawaited(_loadSampleData());
+    unawaited(_loadSavedJobIds());
+  }
+
+  Future<void> _loadSavedJobIds() async {
+    try {
+      final savedJobs = await _savedJobsModel.load();
+      if (!mounted) return;
+      setState(() => _savedJobIds = savedJobs.map((job) => job.id).toSet());
+    } on Exception {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Could not load saved AI jobs.')),
+      );
+    }
+  }
+
+  Future<void> _toggleSavedJob(CareerListing job) async {
+    final jobId = job.id;
+    if (_updatingSavedJobIds.contains(jobId)) return;
+    final wasSaved = _savedJobIds.contains(jobId);
+    setState(() => _updatingSavedJobIds.add(jobId));
+
+    try {
+      final savedJobs = wasSaved
+          ? await _savedJobsModel.remove(job)
+          : await _savedJobsModel.add(job);
+      if (!mounted) return;
+      setState(() => _savedJobIds = savedJobs.map((item) => item.id).toSet());
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            wasSaved ? 'Removed from saved AI jobs.' : 'Saved AI job.',
+          ),
+        ),
+      );
+    } on Exception {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Could not update saved AI jobs.')),
+      );
+    } finally {
+      if (mounted) {
+        setState(() => _updatingSavedJobIds.remove(jobId));
+      }
+    }
+  }
+
+  Future<void> _openSavedJobs() async {
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(builder: (context) => const SavedAiJobsScreen()),
+    );
+    if (mounted) unawaited(_loadSavedJobIds());
+  }
+
+  void _toggleComparison(CareerListing job) {
+    final selectedIndex = _comparisonSelection.indexWhere(
+      (selected) => selected.id == job.id,
+    );
+    if (selectedIndex >= 0) {
+      setState(() => _comparisonSelection.removeAt(selectedIndex));
+      return;
+    }
+    if (_comparisonSelection.length == 2) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Compare up to two AI jobs at once.')),
+      );
+      return;
+    }
+    setState(() => _comparisonSelection.add(job));
+  }
+
+  Future<void> _openComparison() async {
+    if (_comparisonSelection.length != 2) return;
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (context) => AiJobComparisonScreen(
+          jobs: List.unmodifiable(_comparisonSelection),
+        ),
+      ),
+    );
   }
 
   Future<void> _loadSampleData() async {
@@ -62,6 +156,9 @@ class _CareerSearchScreenState extends State<CareerSearchScreen> {
       country: _country,
       experienceLevel: _experienceLevel,
       educationLevel: _educationLevel,
+      primarySkill: _primarySkill,
+      minSkillDemandScore: _skillDemandRange?.start.round(),
+      maxSkillDemandScore: _skillDemandRange?.end.round(),
     );
 
     return Scaffold(
@@ -70,6 +167,28 @@ class _CareerSearchScreenState extends State<CareerSearchScreen> {
         title: const Text('AI Career Search'),
         backgroundColor: colors.surface,
         surfaceTintColor: colors.surface,
+        actions: [
+          IconButton(
+            tooltip:
+                'Compare selected AI jobs (${_comparisonSelection.length}/2)',
+            onPressed: _comparisonSelection.length == 2
+                ? () => unawaited(_openComparison())
+                : null,
+            icon: Badge(
+              label: Text('${_comparisonSelection.length}/2'),
+              child: const Icon(Icons.compare_arrows),
+            ),
+          ),
+          IconButton(
+            tooltip: 'Saved AI jobs (${_savedJobIds.length})',
+            onPressed: () => unawaited(_openSavedJobs()),
+            icon: Badge(
+              isLabelVisible: _savedJobIds.isNotEmpty,
+              label: Text(_savedJobIds.length.toString()),
+              child: const Icon(Icons.bookmarks_rounded),
+            ),
+          ),
+        ],
       ),
       body: Padding(
         padding: const EdgeInsets.all(20),
@@ -120,38 +239,61 @@ class _CareerSearchScreenState extends State<CareerSearchScreen> {
             const SizedBox(height: 4),
             ExpansionTile(
               tilePadding: EdgeInsets.zero,
-              title: const Text('Filter by country, experience, or education'),
+              title: const Text('Filter jobs'),
               children: [
-                _filterDropdown(
-                  label: 'Country',
-                  value: _country,
-                  options: _presenter.countries,
-                  onChanged: (value) => setState(() => _country = value),
-                ),
-                _filterDropdown(
-                  label: 'Experience level',
-                  value: _experienceLevel,
-                  options: _presenter.experienceLevels,
-                  onChanged: (value) =>
-                      setState(() => _experienceLevel = value),
-                ),
-                _filterDropdown(
-                  label: 'Education requirement',
-                  value: _educationLevel,
-                  options: _presenter.educationLevels,
-                  onChanged: (value) => setState(() => _educationLevel = value),
-                ),
-                Align(
-                  alignment: Alignment.centerRight,
-                  child: TextButton(
-                    onPressed: _hasActiveFilters
-                        ? () => setState(() {
-                            _country = null;
-                            _experienceLevel = null;
-                            _educationLevel = null;
-                          })
-                        : null,
-                    child: const Text('Clear filters'),
+                ConstrainedBox(
+                  constraints: BoxConstraints(
+                    maxHeight: MediaQuery.sizeOf(context).height * 0.4,
+                  ),
+                  child: SingleChildScrollView(
+                    child: Column(
+                      children: [
+                        _filterDropdown(
+                          label: 'Country',
+                          value: _country,
+                          options: _presenter.countries,
+                          onChanged: (value) =>
+                              setState(() => _country = value),
+                        ),
+                        _filterDropdown(
+                          label: 'Experience level',
+                          value: _experienceLevel,
+                          options: _presenter.experienceLevels,
+                          onChanged: (value) =>
+                              setState(() => _experienceLevel = value),
+                        ),
+                        _filterDropdown(
+                          label: 'Education requirement',
+                          value: _educationLevel,
+                          options: _presenter.educationLevels,
+                          onChanged: (value) =>
+                              setState(() => _educationLevel = value),
+                        ),
+                        _filterDropdown(
+                          label: 'Primary skill',
+                          value: _primarySkill,
+                          options: _presenter.primarySkills,
+                          onChanged: (value) =>
+                              setState(() => _primarySkill = value),
+                        ),
+                        _skillDemandRangeFilter(),
+                        Align(
+                          alignment: Alignment.centerRight,
+                          child: TextButton(
+                            onPressed: _hasActiveFilters
+                                ? () => setState(() {
+                                    _country = null;
+                                    _experienceLevel = null;
+                                    _educationLevel = null;
+                                    _primarySkill = null;
+                                    _skillDemandRange = null;
+                                  })
+                                : null,
+                            child: const Text('Clear filters'),
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
                 ),
               ],
@@ -221,8 +363,27 @@ class _CareerSearchScreenState extends State<CareerSearchScreen> {
         Expanded(
           child: ListView.builder(
             itemCount: results.length,
-            itemBuilder: (context, index) =>
-                _CareerCard(listing: results[index]),
+            itemBuilder: (context, index) {
+              final listing = results[index];
+              final isUpdating = _updatingSavedJobIds.contains(listing.id);
+              return CareerListingCard(
+                listing: listing,
+                isSaved: _savedJobIds.contains(listing.id),
+                isSelectedForComparison: _comparisonSelection.any(
+                  (selected) => selected.id == listing.id,
+                ),
+                onSavedPressed: isUpdating
+                    ? null
+                    : () => unawaited(_toggleSavedJob(listing)),
+                onComparePressed:
+                    _comparisonSelection.length == 2 &&
+                        !_comparisonSelection.any(
+                          (selected) => selected.id == listing.id,
+                        )
+                    ? null
+                    : () => _toggleComparison(listing),
+              );
+            },
           ),
         ),
       ],
@@ -254,77 +415,34 @@ class _CareerSearchScreenState extends State<CareerSearchScreen> {
       ),
     );
   }
-}
 
-class _CareerCard extends StatelessWidget {
-  const _CareerCard({required this.listing});
+  Widget _skillDemandRangeFilter() {
+    final minimum = _presenter.minimumSkillDemandScore?.toDouble() ?? 0;
+    final maximum = _presenter.maximumSkillDemandScore?.toDouble() ?? 100;
+    final selectedRange = _skillDemandRange ?? RangeValues(minimum, maximum);
 
-  final CareerListing listing;
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = Theme.of(context).colorScheme;
-    return Card(
-      margin: const EdgeInsets.only(bottom: 10),
-      color: colors.surfaceContainerLow,
-      elevation: 1,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-      child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              listing.title,
-              style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                color: colors.onSurface,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-            const SizedBox(height: 6),
-            Text('${listing.country} • ${listing.year}'),
-            const Divider(height: 20),
-            _InfoLine(label: 'Experience', value: listing.experienceLevel),
-            _InfoLine(label: 'Education', value: listing.educationLevel),
-            _InfoLine(
-              label: 'Salary as listed',
-              value: listing.salary.toStringAsFixed(0),
-              valueColor: colors.primary,
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-class _InfoLine extends StatelessWidget {
-  const _InfoLine({required this.label, required this.value, this.valueColor});
-
-  final String label;
-  final String value;
-  final Color? valueColor;
-
-  @override
-  Widget build(BuildContext context) {
-    final foreground = Theme.of(context).colorScheme.onSurface;
     return Padding(
-      padding: const EdgeInsets.only(bottom: 6),
-      child: Text.rich(
-        TextSpan(
-          style: Theme.of(context).textTheme.bodyMedium
-              ?.copyWith(color: foreground),
-          children: [
-            TextSpan(
-              text: '$label: ',
-              style: const TextStyle(fontWeight: FontWeight.w600),
+      padding: const EdgeInsets.symmetric(vertical: 6),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            'Skill demand score: '
+            '${selectedRange.start.round()}–${selectedRange.end.round()}',
+          ),
+          if (minimum < maximum)
+            RangeSlider(
+              min: minimum,
+              max: maximum,
+              divisions: (maximum - minimum).round(),
+              labels: RangeLabels(
+                selectedRange.start.round().toString(),
+                selectedRange.end.round().toString(),
+              ),
+              values: selectedRange,
+              onChanged: (range) => setState(() => _skillDemandRange = range),
             ),
-            TextSpan(
-              text: value,
-              style: TextStyle(color: valueColor ?? foreground),
-            ),
-          ],
-        ),
+        ],
       ),
     );
   }
