@@ -2,23 +2,18 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-
 import '../models/interview_model.dart';
-
 
 const _background = Color(0xFFF4F7FF);
 const _navy = Color(0xFF142447);
 const _blue = Color(0xFF246BFD);
 
-
 class CalendarScreen extends StatefulWidget {
   const CalendarScreen({super.key});
-
 
   @override
   State<CalendarScreen> createState() => _CalendarScreenState();
 }
-
 
 class _CalendarScreenState extends State<CalendarScreen> {
   late final InterviewModel _model = InterviewModel(
@@ -29,13 +24,11 @@ class _CalendarScreenState extends State<CalendarScreen> {
   bool _isLoading = true;
   String? _loadError;
 
-
   @override
   void initState() {
     super.initState();
     _loadInterviews();
   }
-
 
   Future<void> _loadInterviews() async {
     try {
@@ -54,7 +47,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
     }
   }
 
-
   void _showLoadError(String message) {
     if (!mounted) return;
     setState(() {
@@ -62,7 +54,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
       _loadError = message;
     });
   }
-
 
   Future<void> _openInterviewForm({Interview? interview}) async {
     final draft = await showDialog<_InterviewDraft>(
@@ -73,7 +64,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
       ),
     );
     if (draft == null || !mounted) return;
-
 
     try {
       if (interview == null) {
@@ -108,7 +98,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
     }
   }
 
-
   Future<void> _deleteInterview(Interview interview) async {
     final shouldDelete = await showDialog<bool>(
       context: context,
@@ -129,7 +118,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
     );
     if (shouldDelete != true || !mounted) return;
 
-
     try {
       await _model.delete(interview.id);
       if (mounted) setState(() {});
@@ -142,13 +130,11 @@ class _CalendarScreenState extends State<CalendarScreen> {
     }
   }
 
-
   void _showMessage(String message) {
     if (!mounted) return;
     ScaffoldMessenger.of(context)
         .showSnackBar(SnackBar(content: Text(message)));
   }
-
 
   void _changeMonth(int offset) {
     setState(() {
@@ -158,7 +144,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
       );
     });
   }
-
 
   @override
   Widget build(BuildContext context) {
@@ -188,7 +173,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
         ),
       );
     }
-
 
     final dayInterviews = _model.interviews
         .where(
@@ -261,7 +245,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
     );
   }
 
-
   Widget _buildCalendar() {
     final firstOfMonth = DateTime(_visibleMonth.year, _visibleMonth.month);
     final offset = firstOfMonth.weekday % 7;
@@ -270,7 +253,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
       final date = DateUtils.dateOnly(interview.dateTime);
       interviewsByDay[date] = (interviewsByDay[date] ?? 0) + 1;
     }
-
 
     return Card(
       color: Colors.white,
@@ -394,7 +376,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
     );
   }
 
-
   Widget _buildEmptyState() {
     return Card(
       color: Colors.white,
@@ -423,7 +404,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
       ),
     );
   }
-
 
   Widget _buildInterviewCard(Interview interview) {
     return Card(
@@ -472,9 +452,12 @@ class _CalendarScreenState extends State<CalendarScreen> {
                 PopupMenuButton<String>(
                   tooltip: 'Interview actions',
                   onSelected: (action) {
-                    if (action == 'edit')
+                    if (action == 'edit') {
                       _openInterviewForm(interview: interview);
-                    if (action == 'delete') _deleteInterview(interview);
+                    }
+                    if (action == 'delete') {
+                      _deleteInterview(interview);
+                    }
                   },
                   itemBuilder: (context) => const [
                     PopupMenuItem(value: 'edit', child: Text('Edit')),
@@ -502,7 +485,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
     );
   }
 
-
   Widget _detailRow(IconData icon, String label) {
     return Row(
       children: [
@@ -513,17 +495,13 @@ class _CalendarScreenState extends State<CalendarScreen> {
     );
   }
 
-
   bool _isToday(DateTime date) => DateUtils.isSameDay(date, DateTime.now());
-
 
   String _monthLabel(DateTime date) =>
       '${_monthNames[date.month - 1]} ${date.year}';
 
-
   String _formatLongDate(DateTime date) =>
       '${_weekdayNames[date.weekday % 7]}, ${_monthNames[date.month - 1]} ${date.day}';
-
 
   String _formatTime(DateTime date) {
     final hour = date.hour % 12 == 0 ? 12 : date.hour % 12;
@@ -531,7 +509,6 @@ class _CalendarScreenState extends State<CalendarScreen> {
     return '$hour:$minute ${date.hour < 12 ? 'AM' : 'PM'}';
   }
 }
-
 
 const _monthNames = [
   'January',
@@ -548,7 +525,6 @@ const _monthNames = [
   'December',
 ];
 
-
 const _weekdayNames = [
   'Sunday',
   'Monday',
@@ -559,7 +535,6 @@ const _weekdayNames = [
   'Saturday',
 ];
 
-
 class _InterviewDraft {
   const _InterviewDraft({
     required this.company,
@@ -569,7 +544,6 @@ class _InterviewDraft {
     required this.notes,
   });
 
-
   final String company;
   final String role;
   final DateTime dateTime;
@@ -577,19 +551,15 @@ class _InterviewDraft {
   final String notes;
 }
 
-
 class _InterviewFormDialog extends StatefulWidget {
   const _InterviewFormDialog({required this.initialDate, this.interview});
-
 
   final DateTime initialDate;
   final Interview? interview;
 
-
   @override
   State<_InterviewFormDialog> createState() => _InterviewFormDialogState();
 }
-
 
 class _InterviewFormDialogState extends State<_InterviewFormDialog> {
   final _formKey = GlobalKey<FormState>();
@@ -598,7 +568,6 @@ class _InterviewFormDialogState extends State<_InterviewFormDialog> {
   late final TextEditingController _locationController;
   late final TextEditingController _notesController;
   late DateTime _dateTime;
-
 
   @override
   void initState() {
@@ -611,7 +580,6 @@ class _InterviewFormDialogState extends State<_InterviewFormDialog> {
     _dateTime = widget.initialDate;
   }
 
-
   @override
   void dispose() {
     _companyController.dispose();
@@ -620,7 +588,6 @@ class _InterviewFormDialogState extends State<_InterviewFormDialog> {
     _notesController.dispose();
     super.dispose();
   }
-
 
   Future<void> _selectDate() async {
     final date = await showDatePicker(
@@ -641,7 +608,6 @@ class _InterviewFormDialogState extends State<_InterviewFormDialog> {
     });
   }
 
-
   Future<void> _selectTime() async {
     final time = await showTimePicker(
       context: context,
@@ -658,7 +624,6 @@ class _InterviewFormDialogState extends State<_InterviewFormDialog> {
       );
     });
   }
-
 
   @override
   Widget build(BuildContext context) {
@@ -764,7 +729,6 @@ class _InterviewFormDialogState extends State<_InterviewFormDialog> {
       ],
     );
   }
-
 
   String? _requiredValidator(String? value) =>
       value == null || value.trim().isEmpty ? 'Required' : null;
