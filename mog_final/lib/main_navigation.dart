@@ -6,6 +6,7 @@ import 'views/career_goals_screen.dart';
 import 'views/career_search_screen.dart';
 import 'views/job_search_screen.dart';
 import 'views/settings_screen.dart';
+import 'views/videos_screen.dart';
 
 const _pageBackground = Color(0xFFF4F7FF);
 
@@ -25,7 +26,7 @@ class _MainNavigationState extends State<MainNavigation> {
     const CareerSearchScreen(),
     const Text('Calendar'),
     const CareerGoalsScreen(),
-    const Text('Videos'),
+    const VideosScreen(),
     const SettingsScreen(),
   ];
 
