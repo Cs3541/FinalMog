@@ -52,8 +52,11 @@ class _MyAppState extends State<MyApp> {
           debugShowCheckedModeBanner: false,
           theme: ThemeData(
             colorScheme: ColorScheme.fromSeed(
-              seedColor: preferences.themePreset.seedColor,
+              seedColor: preferences.themeSeedColor,
             ),
+            fontFamily: preferences.fontFamily.isEmpty
+                ? null
+                : preferences.fontFamily,
             useMaterial3: true,
           ),
           builder: (context, child) {

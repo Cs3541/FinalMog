@@ -1,4 +1,4 @@
-import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../models/app_preferences.dart';
@@ -28,14 +28,23 @@ class AppPreferencesPresenter {
     preferences.value = AppPreferences.defaults;
     try {
       final storage = await SharedPreferences.getInstance();
+      final savedThemePreset = ThemePreset.fromName(
+        storage.getString(_key(userId, 'theme')),
+      );
       final loaded = AppPreferences(
-        themePreset: ThemePreset.fromName(
-          storage.getString(_key(userId, 'theme')),
+        themePreset: savedThemePreset,
+        themeSeedColor: Color(
+          storage.getInt(_key(userId, 'themeSeedColor')) ??
+              savedThemePreset.seedColor.toARGB32(),
         ),
+        fontFamily: storage.getString(_key(userId, 'fontFamily')) ?? '',
         textSizePercent: _readTextSize(
           storage.getInt(_key(userId, 'textSize')),
         ),
         location: storage.getString(_key(userId, 'location')) ?? '',
+        locationCountry:
+            storage.getString(_key(userId, 'locationCountry')) ?? '',
+        locationState: storage.getString(_key(userId, 'locationState')) ?? '',
       );
 
       if (generation == _loadGeneration && _loadedUserId == userId) {
@@ -63,11 +72,33 @@ class AppPreferencesPresenter {
         _key(userId, 'textSize'),
         next.textSizePercent,
       );
+      final themeSeedColorSaved = await storage.setInt(
+        _key(userId, 'themeSeedColor'),
+        next.themeSeedColor.toARGB32(),
+      );
+      final fontFamilySaved = await storage.setString(
+        _key(userId, 'fontFamily'),
+        next.fontFamily,
+      );
       final locationSaved = await storage.setString(
         _key(userId, 'location'),
         next.location,
       );
-      if (!themeSaved || !textSizeSaved || !locationSaved) {
+      final locationCountrySaved = await storage.setString(
+        _key(userId, 'locationCountry'),
+        next.locationCountry,
+      );
+      final locationStateSaved = await storage.setString(
+        _key(userId, 'locationState'),
+        next.locationState,
+      );
+      if (!themeSaved ||
+          !textSizeSaved ||
+          !themeSeedColorSaved ||
+          !fontFamilySaved ||
+          !locationSaved ||
+          !locationCountrySaved ||
+          !locationStateSaved) {
         throw StateError('Local preferences could not be written.');
       }
       _loadedUserId = userId;
