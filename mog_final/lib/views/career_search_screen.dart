@@ -6,7 +6,6 @@ import '../models/career_search_model.dart';
 import '../models/saved_ai_jobs_model.dart';
 import '../presenters/career_search_presenter.dart';
 import 'ai_job_comparison_screen.dart';
-import 'ai_risk_screen.dart';
 import 'saved_ai_jobs_screen.dart';
 import 'widgets/career_listing_card.dart';
 
@@ -126,14 +125,6 @@ class _CareerSearchScreenState extends State<CareerSearchScreen> {
     );
   }
 
-  Future<void> _openAiRisk(List<CareerListing> jobs) async {
-    await Navigator.of(context).push<void>(
-      MaterialPageRoute<void>(
-        builder: (context) => AiRiskScreen(jobs: List.unmodifiable(jobs)),
-      ),
-    );
-  }
-
   Future<void> _loadSampleData() async {
     setState(() {
       _isLoading = true;
@@ -187,13 +178,6 @@ class _CareerSearchScreenState extends State<CareerSearchScreen> {
               label: Text('${_comparisonSelection.length}/2'),
               child: const Icon(Icons.compare_arrows),
             ),
-          ),
-          IconButton(
-            tooltip: 'Show AI risk for shown jobs (${results.length})',
-            onPressed: results.isEmpty
-                ? null
-                : () => unawaited(_openAiRisk(results)),
-            icon: const Icon(Icons.public),
           ),
           IconButton(
             tooltip: 'Saved AI jobs (${_savedJobIds.length})',

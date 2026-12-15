@@ -2,32 +2,41 @@ import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+
 import 'views/career_goals_screen.dart';
 import 'views/career_search_screen.dart';
+import 'views/calendar_screen.dart';
 import 'views/job_search_screen.dart';
 import 'views/settings_screen.dart';
+import 'views/videos_screen.dart';
+
 
 const _pageBackground = Color(0xFFF4F7FF);
 
+
 class MainNavigation extends StatefulWidget {
   const MainNavigation({super.key});
+
 
   @override
   State<MainNavigation> createState() => _MainNavigationState();
 }
 
+
 class _MainNavigationState extends State<MainNavigation> {
   int _selectedIndex = 0;
+
 
   final List<Widget> _titles = [
     const Text('Home'),
     const JobSearchScreen(),
     const CareerSearchScreen(),
-    const Text('Calendar'),
+    const CalendarScreen(),
     const CareerGoalsScreen(),
-    const Text('Videos'),
+    const VideosScreen(),
     const SettingsScreen(),
   ];
+
 
   @override
   void initState() {
@@ -36,6 +45,7 @@ class _MainNavigationState extends State<MainNavigation> {
       _cancelScheduledNotifications();
     }
   }
+
 
   Future<void> _cancelScheduledNotifications() async {
     try {} on PlatformException catch (error) {
@@ -53,6 +63,7 @@ class _MainNavigationState extends State<MainNavigation> {
       });
     }
   }
+
 
   @override
   Widget build(BuildContext context) {
@@ -112,3 +123,5 @@ class _MainNavigationState extends State<MainNavigation> {
     );
   }
 }
+
+
