@@ -3,6 +3,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import 'views/career_goals_screen.dart';
+import 'views/career_search_screen.dart';
 import 'views/job_search_screen.dart';
 import 'views/settings_screen.dart';
 import 'views/videos_screen.dart';
@@ -22,6 +23,7 @@ class _MainNavigationState extends State<MainNavigation> {
   final List<Widget> _titles = [
     const Text('Home'),
     const JobSearchScreen(),
+    const CareerSearchScreen(),
     const Text('Calendar'),
     const CareerGoalsScreen(),
     const VideosScreen(),
@@ -80,6 +82,11 @@ class _MainNavigationState extends State<MainNavigation> {
             icon: Icon(Icons.search_outlined),
             selectedIcon: Icon(Icons.search_rounded),
             label: 'Job Search',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.auto_awesome_outlined),
+            selectedIcon: Icon(Icons.auto_awesome),
+            label: 'AI Search',
           ),
           NavigationDestination(
             icon: Icon(Icons.calendar_month_outlined),
