@@ -63,6 +63,7 @@ flutter:
 
   assets:
     - lib/jobs.csv
+    - assets/ai_jobs.json
 
   # To add assets to your application, add an assets section, like this:
   # assets:
