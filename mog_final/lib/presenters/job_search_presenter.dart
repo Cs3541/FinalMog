@@ -8,6 +8,16 @@ class JobSearchPresenter {
 
   JobSearchPresenter(this._criteria);
 
+  List<String> get availableCities {
+    final cities = _allJobs
+        .map((job) => job.location?.trim() ?? '')
+        .where((city) => city.isNotEmpty)
+        .toSet()
+        .toList()
+      ..sort((a, b) => a.toLowerCase().compareTo(b.toLowerCase()));
+    return cities;
+  }
+
   Future<void> loadJobs() async {
     _allJobs = await JobSearchModel.loadJobs();
     results = _allJobs;

@@ -44,10 +44,56 @@ class _JobSearchScreenState extends State<JobSearchScreen> {
               onChanged: (value) => _criteria.jobTitle = value,
               onSubmitted: (_) => _search(),
             ),
-            TextField(
-              decoration: const InputDecoration(labelText: 'Location'),
-              onChanged: (value) => _criteria.location = value,
-              onSubmitted: (_) => _search(),
+            Autocomplete<String>(
+              optionsBuilder: (value) {
+                final query = value.text.trim().toLowerCase();
+                if (query.isEmpty) return const Iterable<String>.empty();
+                return _presenter.availableCities
+                    .where((city) => city.toLowerCase().contains(query))
+                    .take(8);
+              },
+              onSelected: (city) {
+                _criteria.location = city;
+                _search();
+              },
+              fieldViewBuilder:
+                  (context, controller, focusNode, onFieldSubmitted) =>
+                      TextField(
+                        controller: controller,
+                        focusNode: focusNode,
+                        decoration: const InputDecoration(
+                          labelText: 'City',
+                          hintText: 'Search by city',
+                        ),
+                        onChanged: (value) => _criteria.location = value,
+                        onSubmitted: (_) => _search(),
+                      ),
+              optionsViewBuilder: (context, onSelected, options) {
+                final cities = options.toList();
+                return Align(
+                  alignment: Alignment.topLeft,
+                  child: Material(
+                    elevation: 4,
+                    borderRadius: BorderRadius.circular(8),
+                    child: SizedBox(
+                      width: MediaQuery.sizeOf(context).width - 32,
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(maxHeight: 240),
+                        child: ListView.builder(
+                          padding: EdgeInsets.zero,
+                          shrinkWrap: true,
+                          itemCount: cities.length,
+                          itemBuilder: (context, index) => ListTile(
+                            leading: const Icon(Icons.location_on_outlined),
+                            title: Text(cities[index]),
+                            onTap: () => onSelected(cities[index]),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                );
+              },
             ),
             TextField(
               decoration: const InputDecoration(labelText: 'Company'),
