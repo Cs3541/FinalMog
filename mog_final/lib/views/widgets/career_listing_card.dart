@@ -9,6 +9,7 @@ class CareerListingCard extends StatelessWidget {
     required this.isSelectedForComparison,
     required this.onSavedPressed,
     required this.onComparePressed,
+    required this.onAiRiskPressed,
     super.key,
   });
 
@@ -17,6 +18,7 @@ class CareerListingCard extends StatelessWidget {
   final bool isSelectedForComparison;
   final VoidCallback? onSavedPressed;
   final VoidCallback? onComparePressed;
+  final VoidCallback? onAiRiskPressed;
 
   @override
   Widget build(BuildContext context) {
@@ -67,6 +69,15 @@ class CareerListingCard extends StatelessWidget {
             ),
             const SizedBox(height: 6),
             Text('${listing.country} • ${listing.year}'),
+            const SizedBox(height: 8),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: OutlinedButton.icon(
+                onPressed: onAiRiskPressed,
+                icon: const Icon(Icons.insights),
+                label: const Text('Show AI Risk'),
+              ),
+            ),
             const Divider(height: 20),
             _InfoLine(label: 'Experience', value: listing.experienceLevel),
             _InfoLine(label: 'Education', value: listing.educationLevel),

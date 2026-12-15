@@ -4,7 +4,9 @@ import 'package:flutter/material.dart';
 
 import '../models/career_search_model.dart';
 import '../models/saved_ai_jobs_model.dart';
+import '../presenters/ai_risk_presenter.dart';
 import 'ai_job_comparison_screen.dart';
+import 'ai_risk_screen.dart';
 import 'widgets/career_listing_card.dart';
 
 class SavedAiJobsScreen extends StatefulWidget {
@@ -16,6 +18,7 @@ class SavedAiJobsScreen extends StatefulWidget {
 
 class _SavedAiJobsScreenState extends State<SavedAiJobsScreen> {
   final _model = SavedAiJobsModel();
+  final _aiRiskPresenter = AiRiskPresenter();
   List<CareerListing> _savedJobs = const [];
   final List<CareerListing> _comparisonSelection = [];
   bool _isLoading = true;
@@ -94,6 +97,17 @@ class _SavedAiJobsScreenState extends State<SavedAiJobsScreen> {
     );
   }
 
+  Future<void> _openAiRisk(CareerListing listing) async {
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (context) => AiRiskScreen(
+          positionTitle: listing.title,
+          presenter: _aiRiskPresenter,
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -156,6 +170,7 @@ class _SavedAiJobsScreenState extends State<SavedAiJobsScreen> {
                   !_comparisonSelection.any((selected) => selected.id == job.id)
               ? null
               : () => _toggleComparison(job),
+          onAiRiskPressed: () => unawaited(_openAiRisk(job)),
         );
       },
     );

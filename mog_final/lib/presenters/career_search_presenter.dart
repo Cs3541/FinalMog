@@ -12,11 +12,17 @@ class CareerSearchPresenter {
     'salary',
     'primary_skill',
     'skill_demand_score',
+    'ai_risk_score',
+    'ai_risk_category',
+    'job_survival_class',
+    'salary_bucket',
+    'job_openings',
   };
 
   List<CareerListing> _listings = const [];
 
   int get listingCount => _listings.length;
+  List<CareerListing> get listings => _listings;
 
   List<String> get countries => _options((listing) => listing.country);
   List<String> get experienceLevels =>
