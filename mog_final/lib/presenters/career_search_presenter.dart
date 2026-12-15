@@ -1,6 +1,7 @@
 import 'package:flutter/services.dart';
 
 import '../models/career_search_model.dart';
+import '../models/csv_row_parser.dart';
 
 class CareerSearchPresenter {
   static const _requiredFields = {
@@ -41,14 +42,14 @@ class CareerSearchPresenter {
       throw const FormatException('AI jobs CSV is empty');
     }
 
-    final headers = _parseCsvLine(lines.first);
+    final headers = parseCsvRow(lines.first);
     if (!_requiredFields.every(headers.contains)) {
       throw const FormatException('AI jobs CSV is missing required columns');
     }
 
     final listings = <CareerListing>[];
     for (final line in lines.skip(1)) {
-      final values = _parseCsvLine(line);
+      final values = parseCsvRow(line);
       if (values.length != headers.length) {
         throw const FormatException('AI jobs CSV row has an unexpected shape');
       }
@@ -114,29 +115,5 @@ class CareerSearchPresenter {
 
   bool _matches(String value, String? selected) {
     return selected == null || value.toLowerCase() == selected.toLowerCase();
-  }
-
-  List<String> _parseCsvLine(String line) {
-    final fields = <String>[];
-    final buffer = StringBuffer();
-    var inQuotes = false;
-    for (var i = 0; i < line.length; i++) {
-      final character = line[i];
-      if (character == '"') {
-        if (inQuotes && i + 1 < line.length && line[i + 1] == '"') {
-          buffer.write('"');
-          i++;
-        } else {
-          inQuotes = !inQuotes;
-        }
-      } else if (character == ',' && !inQuotes) {
-        fields.add(buffer.toString().trim());
-        buffer.clear();
-      } else {
-        buffer.write(character);
-      }
-    }
-    fields.add(buffer.toString().trim());
-    return fields;
   }
 }

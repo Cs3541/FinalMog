@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../models/career_search_model.dart';
 import '../models/saved_ai_jobs_model.dart';
 import 'ai_job_comparison_screen.dart';
+import 'ai_risk_screen.dart';
 import 'widgets/career_listing_card.dart';
 
 class SavedAiJobsScreen extends StatefulWidget {
@@ -94,12 +95,27 @@ class _SavedAiJobsScreenState extends State<SavedAiJobsScreen> {
     );
   }
 
+  Future<void> _openAiRisk() async {
+    await Navigator.of(context).push<void>(
+      MaterialPageRoute<void>(
+        builder: (context) => AiRiskScreen(jobs: List.unmodifiable(_savedJobs)),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Saved AI Jobs'),
         actions: [
+          TextButton.icon(
+            onPressed: _savedJobs.isEmpty
+                ? null
+                : () => unawaited(_openAiRisk()),
+            icon: const Icon(Icons.public),
+            label: const Text('AI risk'),
+          ),
           IconButton(
             tooltip:
                 'Compare selected AI jobs (${_comparisonSelection.length}/2)',
